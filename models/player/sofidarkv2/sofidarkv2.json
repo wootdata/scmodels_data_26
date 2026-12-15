@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1057,
+							"texid": 0
+						}, 
+						{
+							"polys": 11,
+							"texid": 1
+						}, 
+						{
+							"polys": 54,
+							"texid": 2
+						}
+					],
 					"name": "mc",
 					"polys": 1122,
 					"verts": 608
@@ -30,6 +44,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 264,
+							"texid": 3
+						}, 
+						{
+							"polys": 236,
+							"texid": 4
+						}, 
+						{
+							"polys": 420,
+							"texid": 5
+						}, 
+						{
+							"polys": 140,
+							"texid": 6
+						}, 
+						{
+							"polys": 104,
+							"texid": 7
+						}, 
+						{
+							"polys": 32,
+							"texid": 8
+						}, 
+						{
+							"polys": 402,
+							"texid": 9
+						}, 
+						{
+							"polys": 344,
+							"texid": 10
+						}, 
+						{
+							"polys": 168,
+							"texid": 11
+						}
+					],
 					"name": "armas",
 					"polys": 2110,
 					"verts": 1214

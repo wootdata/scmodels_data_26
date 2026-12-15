@@ -25,6 +25,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 296,
+							"texid": 0
+						}, 
+						{
+							"polys": 98,
+							"texid": 1
+						}, 
+						{
+							"polys": 359,
+							"texid": 2
+						}, 
+						{
+							"polys": 29,
+							"texid": 3
+						}, 
+						{
+							"polys": 418,
+							"texid": 4
+						}, 
+						{
+							"polys": 26,
+							"texid": 5
+						}, 
+						{
+							"polys": 16,
+							"texid": 6
+						}, 
+						{
+							"polys": 404,
+							"texid": 7
+						}, 
+						{
+							"polys": 104,
+							"texid": 8
+						}, 
+						{
+							"polys": 728,
+							"texid": 9
+						}, 
+						{
+							"polys": 495,
+							"texid": 10
+						}
+					],
 					"name": "jeice",
 					"polys": 2973,
 					"verts": 1562

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1032,
+							"texid": 0
+						}
+					],
 					"name": "arctic",
 					"polys": 1032,
 					"verts": 540
@@ -35,6 +41,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 182,
+							"texid": 1
+						}, 
+						{
+							"polys": 126,
+							"texid": 2
+						}, 
+						{
+							"polys": 68,
+							"texid": 3
+						}, 
+						{
+							"polys": 12,
+							"texid": 4
+						}
+					],
 					"name": "Grey3",
 					"polys": 388,
 					"verts": 233

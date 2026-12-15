@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 886,
+							"texid": 0
+						}, 
+						{
+							"polys": 146,
+							"texid": 1
+						}, 
+						{
+							"polys": 208,
+							"texid": 2
+						}
+					],
 					"name": "gokussj",
 					"polys": 1240,
 					"verts": 622

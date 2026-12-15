@@ -25,6 +25,56 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 214,
+							"texid": 0
+						}, 
+						{
+							"polys": 234,
+							"texid": 1
+						}, 
+						{
+							"polys": 650,
+							"texid": 2
+						}, 
+						{
+							"polys": 320,
+							"texid": 3
+						}, 
+						{
+							"polys": 160,
+							"texid": 4
+						}, 
+						{
+							"polys": 232,
+							"texid": 5
+						}, 
+						{
+							"polys": 408,
+							"texid": 6
+						}, 
+						{
+							"polys": 406,
+							"texid": 7
+						}, 
+						{
+							"polys": 224,
+							"texid": 8
+						}, 
+						{
+							"polys": 94,
+							"texid": 9
+						}, 
+						{
+							"polys": 148,
+							"texid": 10
+						}, 
+						{
+							"polys": 47,
+							"texid": 11
+						}
+					],
 					"name": "terror",
 					"polys": 3137,
 					"verts": 1812

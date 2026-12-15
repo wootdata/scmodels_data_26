@@ -25,6 +25,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 576,
+							"texid": 0
+						}, 
+						{
+							"polys": 128,
+							"texid": 1
+						}, 
+						{
+							"polys": 316,
+							"texid": 2
+						}, 
+						{
+							"polys": 20,
+							"texid": 3
+						}, 
+						{
+							"polys": 96,
+							"texid": 4
+						}, 
+						{
+							"polys": 20,
+							"texid": 5
+						}, 
+						{
+							"polys": 24,
+							"texid": 6
+						}, 
+						{
+							"polys": 312,
+							"texid": 7
+						}, 
+						{
+							"polys": 56,
+							"texid": 8
+						}, 
+						{
+							"polys": 424,
+							"texid": 9
+						}
+					],
 					"name": "axis_mg_ref",
 					"polys": 1972,
 					"verts": 1074
@@ -35,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 18,
+							"texid": 10
+						}, 
+						{
+							"polys": 346,
+							"texid": 11
+						}
+					],
 					"name": "Axis-Helmet1",
 					"polys": 364,
 					"verts": 206
@@ -45,6 +97,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 64,
+							"texid": 12
+						}, 
+						{
+							"polys": 1116,
+							"texid": 13
+						}, 
+						{
+							"polys": 400,
+							"texid": 14
+						}, 
+						{
+							"polys": 150,
+							"texid": 15
+						}, 
+						{
+							"polys": 156,
+							"texid": 16
+						}, 
+						{
+							"polys": 18,
+							"texid": 10
+						}, 
+						{
+							"polys": 382,
+							"texid": 11
+						}
+					],
 					"name": "Axis-MediumHead",
 					"polys": 2286,
 					"verts": 1208
@@ -55,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2354,
+							"texid": 17
+						}
+					],
 					"name": "axis_mg_chain",
 					"polys": 2354,
 					"verts": 1312

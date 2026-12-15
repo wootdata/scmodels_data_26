@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1568,
+							"texid": 0
+						}, 
+						{
+							"polys": 688,
+							"texid": 1
+						}
+					],
 					"name": "AmongUs_Crewmate_up",
 					"polys": 2256,
 					"verts": 1153
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2256,
+							"texid": 2
+						}
+					],
 					"name": "AmongUs_Crewmate_up_black",
 					"polys": 2256,
 					"verts": 1193
@@ -45,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 446,
+							"texid": 2
+						}, 
+						{
+							"polys": 448,
+							"texid": 0
+						}
+					],
 					"name": "AmongUs_Crewmate_hands",
 					"polys": 894,
 					"verts": 454
@@ -55,6 +81,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2030,
+							"texid": 0
+						}, 
+						{
+							"polys": 1984,
+							"texid": 2
+						}
+					],
 					"name": "AmongUs_Crewmate_down",
 					"polys": 4014,
 					"verts": 2034
@@ -65,6 +101,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 198,
+							"texid": 2
+						}, 
+						{
+							"polys": 198,
+							"texid": 3
+						}
+					],
 					"name": "AmongUs_Crewmate_bone",
 					"polys": 396,
 					"verts": 202
@@ -75,6 +121,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 960,
+							"texid": 0
+						}, 
+						{
+							"polys": 960,
+							"texid": 2
+						}
+					],
 					"name": "AmongUs_Crewmate_backpack",
 					"polys": 1920,
 					"verts": 964

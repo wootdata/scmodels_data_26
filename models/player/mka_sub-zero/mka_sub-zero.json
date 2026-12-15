@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 517,
+							"texid": 0
+						}, 
+						{
+							"polys": 1377,
+							"texid": 1
+						}, 
+						{
+							"polys": 1140,
+							"texid": 2
+						}
+					],
 					"name": "sub-zero-torso5",
 					"polys": 3034,
 					"verts": 1587
@@ -35,6 +49,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 576,
+							"texid": 3
+						}, 
+						{
+							"polys": 277,
+							"texid": 4
+						}, 
+						{
+							"polys": 420,
+							"texid": 5
+						}, 
+						{
+							"polys": 144,
+							"texid": 6
+						}
+					],
 					"name": "sub-zero-misc4",
 					"polys": 1417,
 					"verts": 802
@@ -45,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 100,
+							"texid": 5
+						}, 
+						{
+							"polys": 1288,
+							"texid": 7
+						}
+					],
 					"name": "sub-zero-legs3",
 					"polys": 1388,
 					"verts": 705

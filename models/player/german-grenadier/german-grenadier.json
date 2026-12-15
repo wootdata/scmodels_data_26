@@ -4,6 +4,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 312,
+							"texid": 0
+						}, 
+						{
+							"polys": 399,
+							"texid": 1
+						}, 
+						{
+							"polys": 274,
+							"texid": 2
+						}, 
+						{
+							"polys": 333,
+							"texid": 3
+						}, 
+						{
+							"polys": 20,
+							"texid": 4
+						}, 
+						{
+							"polys": 124,
+							"texid": 5
+						}
+					],
 					"name": "body",
 					"polys": 1462,
 					"verts": 730
@@ -14,16 +40,62 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 218,
+							"texid": 6
+						}, 
+						{
+							"polys": 56,
+							"texid": 0
+						}
+					],
 					"name": "helmet",
 					"polys": 274,
 					"verts": 146
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 218,
+							"texid": 6
+						}, 
+						{
+							"polys": 56,
+							"texid": 7
+						}, 
+						{
+							"polys": 150,
+							"texid": 8
+						}, 
+						{
+							"polys": 14,
+							"texid": 9
+						}
+					],
 					"name": "gasmask",
 					"polys": 438,
 					"verts": 236
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 218,
+							"texid": 6
+						}, 
+						{
+							"polys": 56,
+							"texid": 7
+						}, 
+						{
+							"polys": 150,
+							"texid": 8
+						}, 
+						{
+							"polys": 14,
+							"texid": 9
+						}
+					],
 					"name": "mask_mobile",
 					"polys": 438,
 					"verts": 236
@@ -34,36 +106,73 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 52,
+							"texid": 10
+						}
+					],
 					"name": "beard1",
 					"polys": 52,
 					"verts": 32
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 52,
+							"texid": 10
+						}
+					],
 					"name": "beard2",
 					"polys": 52,
 					"verts": 32
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 42,
+							"texid": 10
+						}
+					],
 					"name": "beard3",
 					"polys": 42,
 					"verts": 26
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 75,
+							"texid": 10
+						}
+					],
 					"name": "beard4",
 					"polys": 75,
 					"verts": 48
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 143,
+							"texid": 10
+						}
+					],
 					"name": "beard5",
 					"polys": 143,
 					"verts": 85
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 100,
+							"texid": 10
+						}
+					],
 					"name": "beard6",
 					"polys": 100,
 					"verts": 63

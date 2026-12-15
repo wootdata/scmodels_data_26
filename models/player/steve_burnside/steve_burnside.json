@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2313,
+							"texid": 0
+						}
+					],
 					"name": "remera",
 					"polys": 2313,
 					"verts": 1283
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2485,
+							"texid": 1
+						}
+					],
 					"name": "pelo",
 					"polys": 2485,
 					"verts": 1010
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1785,
+							"texid": 2
+						}
+					],
 					"name": "cabeza1",
 					"polys": 1785,
 					"verts": 953
@@ -50,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3478,
+							"texid": 2
+						}
+					],
 					"name": "cabeza2",
 					"polys": 3478,
 					"verts": 1776
@@ -60,6 +84,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3888,
+							"texid": 3
+						}
+					],
 					"name": "ropas",
 					"polys": 3888,
 					"verts": 1980
@@ -70,6 +100,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1964,
+							"texid": 4
+						}
+					],
 					"name": "otro",
 					"polys": 1964,
 					"verts": 1025
@@ -80,6 +116,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1152,
+							"texid": 5
+						}
+					],
 					"name": "manos",
 					"polys": 1152,
 					"verts": 580

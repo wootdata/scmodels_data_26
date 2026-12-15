@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 916,
+							"texid": 0
+						}, 
+						{
+							"polys": 17,
+							"texid": 1
+						}, 
+						{
+							"polys": 302,
+							"texid": 2
+						}, 
+						{
+							"polys": 24,
+							"texid": 3
+						}, 
+						{
+							"polys": 12,
+							"texid": 4
+						}, 
+						{
+							"polys": 17,
+							"texid": 5
+						}
+					],
 					"name": "Doom_ref",
 					"polys": 1288,
 					"verts": 651

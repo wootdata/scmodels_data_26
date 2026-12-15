@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3396,
+							"texid": 0
+						}
+					],
 					"name": "ikusan1h",
 					"polys": 3396,
 					"verts": 1689
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 728,
+							"texid": 0
+						}, 
+						{
+							"polys": 620,
+							"texid": 1
+						}
+					],
 					"name": "ikusan2",
 					"polys": 1348,
 					"verts": 796
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 290,
+							"texid": 2
+						}
+					],
 					"name": "ikusan2a",
 					"polys": 290,
 					"verts": 163
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1246,
+							"texid": 0
+						}
+					],
 					"name": "ikusan3",
 					"polys": 1246,
 					"verts": 691

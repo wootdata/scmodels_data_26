@@ -25,6 +25,64 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 610,
+							"texid": 0
+						}, 
+						{
+							"polys": 516,
+							"texid": 1
+						}, 
+						{
+							"polys": 52,
+							"texid": 2
+						}, 
+						{
+							"polys": 64,
+							"texid": 3
+						}, 
+						{
+							"polys": 800,
+							"texid": 4
+						}, 
+						{
+							"polys": 148,
+							"texid": 5
+						}, 
+						{
+							"polys": 54,
+							"texid": 6
+						}, 
+						{
+							"polys": 24,
+							"texid": 7
+						}, 
+						{
+							"polys": 182,
+							"texid": 8
+						}, 
+						{
+							"polys": 464,
+							"texid": 9
+						}, 
+						{
+							"polys": 116,
+							"texid": 10
+						}, 
+						{
+							"polys": 622,
+							"texid": 11
+						}, 
+						{
+							"polys": 20,
+							"texid": 12
+						}, 
+						{
+							"polys": 89,
+							"texid": 13
+						}
+					],
 					"name": "torch_bloody_Raptor",
 					"polys": 3761,
 					"verts": 1997

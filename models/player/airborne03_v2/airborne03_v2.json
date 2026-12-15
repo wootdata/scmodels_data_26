@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 14,
+							"texid": 0
+						}, 
+						{
+							"polys": 1814,
+							"texid": 1
+						}, 
+						{
+							"polys": 14,
+							"texid": 2
+						}, 
+						{
+							"polys": 224,
+							"texid": 3
+						}
+					],
 					"name": "airborne_head",
 					"polys": 2066,
 					"verts": 1101
@@ -35,6 +53,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1225,
+							"texid": 4
+						}, 
+						{
+							"polys": 1096,
+							"texid": 5
+						}
+					],
 					"name": "airborne_chest",
 					"polys": 2321,
 					"verts": 1191
@@ -45,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1078,
+							"texid": 5
+						}
+					],
 					"name": "airborne_leg",
 					"polys": 1078,
 					"verts": 545

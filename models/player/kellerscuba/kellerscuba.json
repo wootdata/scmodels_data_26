@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 44,
+							"texid": 0
+						}, 
+						{
+							"polys": 678,
+							"texid": 1
+						}, 
+						{
+							"polys": 627,
+							"texid": 2
+						}, 
+						{
+							"polys": 174,
+							"texid": 3
+						}, 
+						{
+							"polys": 31,
+							"texid": 4
+						}, 
+						{
+							"polys": 460,
+							"texid": 5
+						}, 
+						{
+							"polys": 236,
+							"texid": 6
+						}, 
+						{
+							"polys": 259,
+							"texid": 7
+						}, 
+						{
+							"polys": 42,
+							"texid": 8
+						}
+					],
 					"name": "reo",
 					"polys": 2551,
 					"verts": 1361

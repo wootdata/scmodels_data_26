@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 374,
+							"texid": 0
+						}, 
+						{
+							"polys": 55,
+							"texid": 1
+						}, 
+						{
+							"polys": 648,
+							"texid": 2
+						}, 
+						{
+							"polys": 30,
+							"texid": 3
+						}
+					],
 					"name": "DM_Massn_Reference",
 					"polys": 1107,
 					"verts": 607

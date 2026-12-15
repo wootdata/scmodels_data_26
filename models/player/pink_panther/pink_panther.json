@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 990,
+							"texid": 0
+						}
+					],
 					"name": "neu",
 					"polys": 990,
 					"verts": 370

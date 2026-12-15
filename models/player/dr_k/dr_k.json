@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1586,
+							"texid": 0
+						}, 
+						{
+							"polys": 208,
+							"texid": 1
+						}, 
+						{
+							"polys": 100,
+							"texid": 2
+						}, 
+						{
+							"polys": 498,
+							"texid": 3
+						}
+					],
 					"name": "Dr_K-1",
 					"polys": 2392,
 					"verts": 1306
@@ -35,6 +53,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1110,
+							"texid": 0
+						}, 
+						{
+							"polys": 317,
+							"texid": 1
+						}, 
+						{
+							"polys": 292,
+							"texid": 2
+						}
+					],
 					"name": "Dr_K-2",
 					"polys": 1719,
 					"verts": 905
@@ -45,6 +77,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 610,
+							"texid": 0
+						}, 
+						{
+							"polys": 1188,
+							"texid": 2
+						}, 
+						{
+							"polys": 594,
+							"texid": 1
+						}
+					],
 					"name": "Dr_K-3",
 					"polys": 2392,
 					"verts": 1353
@@ -55,6 +101,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 632,
+							"texid": 0
+						}, 
+						{
+							"polys": 1188,
+							"texid": 2
+						}, 
+						{
+							"polys": 481,
+							"texid": 1
+						}
+					],
 					"name": "Dr_K-4",
 					"polys": 2301,
 					"verts": 1298

@@ -20,6 +20,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 102,
+							"texid": 0
+						}, 
+						{
+							"polys": 232,
+							"texid": 1
+						}, 
+						{
+							"polys": 701,
+							"texid": 2
+						}, 
+						{
+							"polys": 512,
+							"texid": 3
+						}, 
+						{
+							"polys": 23,
+							"texid": 4
+						}, 
+						{
+							"polys": 490,
+							"texid": 5
+						}, 
+						{
+							"polys": 1601,
+							"texid": 6
+						}
+					],
 					"name": "actiongordonpjs",
 					"polys": 3661,
 					"verts": 1971

@@ -15,11 +15,18 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 234,
+							"texid": 0
+						}
+					],
 					"name": "legs_visible",
 					"polys": 234,
 					"verts": 122
 				}, 
 				{
+					"meshes": [],
 					"name": "legs_hidden",
 					"polys": 0,
 					"verts": 0
@@ -30,11 +37,18 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 192,
+							"texid": 1
+						}
+					],
 					"name": "head_visible",
 					"polys": 192,
 					"verts": 101
 				}, 
 				{
+					"meshes": [],
 					"name": "head_hidden",
 					"polys": 0,
 					"verts": 0
@@ -45,11 +59,18 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 104,
+							"texid": 2
+						}
+					],
 					"name": "torso_visible",
 					"polys": 104,
 					"verts": 66
 				}, 
 				{
+					"meshes": [],
 					"name": "torso_hidden",
 					"polys": 0,
 					"verts": 0
@@ -60,11 +81,18 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 424,
+							"texid": 3
+						}
+					],
 					"name": "arms_visible",
 					"polys": 424,
 					"verts": 222
 				}, 
 				{
+					"meshes": [],
 					"name": "arms_hidden",
 					"polys": 0,
 					"verts": 0

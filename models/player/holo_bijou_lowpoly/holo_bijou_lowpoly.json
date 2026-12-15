@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 632,
+							"texid": 0
+						}
+					],
 					"name": "Bijou",
 					"polys": 632,
 					"verts": 326

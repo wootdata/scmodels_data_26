@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 721,
+							"texid": 0
+						}
+					],
 					"name": "arctic",
 					"polys": 721,
 					"verts": 342
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3592,
+							"texid": 1
+						}
+					],
 					"name": "referencia 2",
 					"polys": 3592,
 					"verts": 1830
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1624,
+							"texid": 1
+						}
+					],
 					"name": "referencia",
 					"polys": 1624,
 					"verts": 868
@@ -50,6 +68,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 32,
+							"texid": 2
+						}, 
+						{
+							"polys": 195,
+							"texid": 3
+						}, 
+						{
+							"polys": 2691,
+							"texid": 4
+						}
+					],
 					"name": "cabeza",
 					"polys": 2918,
 					"verts": 1476

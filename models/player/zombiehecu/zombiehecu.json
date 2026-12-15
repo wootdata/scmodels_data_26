@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 168,
+							"texid": 0
+						}, 
+						{
+							"polys": 76,
+							"texid": 1
+						}, 
+						{
+							"polys": 372,
+							"texid": 2
+						}, 
+						{
+							"polys": 412,
+							"texid": 3
+						}, 
+						{
+							"polys": 636,
+							"texid": 4
+						}, 
+						{
+							"polys": 144,
+							"texid": 5
+						}, 
+						{
+							"polys": 182,
+							"texid": 6
+						}, 
+						{
+							"polys": 72,
+							"texid": 7
+						}
+					],
 					"name": "zombie_soldier_ref",
 					"polys": 2062,
 					"verts": 1110

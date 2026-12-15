@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 926,
+							"texid": 0
+						}, 
+						{
+							"polys": 238,
+							"texid": 1
+						}
+					],
 					"name": "onigiri",
 					"polys": 1164,
 					"verts": 604

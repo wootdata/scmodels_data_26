@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3696,
+							"texid": 0
+						}
+					],
 					"name": "natumi1",
 					"polys": 3696,
 					"verts": 1708
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1596,
+							"texid": 0
+						}
+					],
 					"name": "natumi2",
 					"polys": 1596,
 					"verts": 827
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 605,
+							"texid": 1
+						}
+					],
 					"name": "dummy",
 					"polys": 605,
 					"verts": 26

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 694,
+							"texid": 0
+						}, 
+						{
+							"polys": 231,
+							"texid": 1
+						}
+					],
 					"name": "mendez_ref",
 					"polys": 925,
 					"verts": 484

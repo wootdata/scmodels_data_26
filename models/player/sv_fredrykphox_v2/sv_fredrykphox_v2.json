@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 266,
+							"texid": 0
+						}, 
+						{
+							"polys": 654,
+							"texid": 1
+						}, 
+						{
+							"polys": 212,
+							"texid": 2
+						}, 
+						{
+							"polys": 448,
+							"texid": 3
+						}
+					],
 					"name": "00_fredreference",
 					"polys": 1580,
 					"verts": 819

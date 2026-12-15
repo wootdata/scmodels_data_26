@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3208,
+							"texid": 0
+						}
+					],
 					"name": "alas",
 					"polys": 3208,
 					"verts": 1853
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2540,
+							"texid": 1
+						}
+					],
 					"name": "arms",
 					"polys": 2540,
 					"verts": 1439
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2562,
+							"texid": 2
+						}
+					],
 					"name": "cabello",
 					"polys": 2562,
 					"verts": 2023
@@ -50,6 +68,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 52,
+							"texid": 3
+						}, 
+						{
+							"polys": 392,
+							"texid": 4
+						}, 
+						{
+							"polys": 90,
+							"texid": 5
+						}, 
+						{
+							"polys": 62,
+							"texid": 6
+						}, 
+						{
+							"polys": 1872,
+							"texid": 7
+						}, 
+						{
+							"polys": 723,
+							"texid": 8
+						}
+					],
 					"name": "eyes legs",
 					"polys": 3191,
 					"verts": 1698
@@ -60,6 +104,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3531,
+							"texid": 9
+						}
+					],
 					"name": "falda1p1",
 					"polys": 3531,
 					"verts": 1077
@@ -70,6 +120,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3213,
+							"texid": 9
+						}
+					],
 					"name": "falda1p2",
 					"polys": 3213,
 					"verts": 983
@@ -80,6 +136,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3407,
+							"texid": 9
+						}
+					],
 					"name": "falda2p1",
 					"polys": 3407,
 					"verts": 1040
@@ -90,6 +152,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3327,
+							"texid": 9
+						}
+					],
 					"name": "falda2p2",
 					"polys": 3327,
 					"verts": 1021
@@ -100,6 +168,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3403,
+							"texid": 9
+						}
+					],
 					"name": "falda3p1",
 					"polys": 3403,
 					"verts": 1039
@@ -110,6 +184,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3399,
+							"texid": 9
+						}
+					],
 					"name": "falda3p2",
 					"polys": 3399,
 					"verts": 1044
@@ -120,6 +200,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1626,
+							"texid": 10
+						}, 
+						{
+							"polys": 178,
+							"texid": 11
+						}
+					],
 					"name": "ropa interior",
 					"polys": 1804,
 					"verts": 852
@@ -130,6 +220,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3072,
+							"texid": 12
+						}
+					],
 					"name": "ropa1",
 					"polys": 3072,
 					"verts": 1719
@@ -140,6 +236,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2117,
+							"texid": 13
+						}
+					],
 					"name": "ropa2",
 					"polys": 2117,
 					"verts": 1165
@@ -150,6 +252,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3493,
+							"texid": 13
+						}
+					],
 					"name": "ropa3",
 					"polys": 3493,
 					"verts": 1931
@@ -160,6 +268,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1738,
+							"texid": 14
+						}
+					],
 					"name": "spine,legs",
 					"polys": 1738,
 					"verts": 970
@@ -170,6 +284,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3005,
+							"texid": 10
+						}
+					],
 					"name": "zapatos",
 					"polys": 3005,
 					"verts": 1900
@@ -180,6 +300,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2562,
+							"texid": 2
+						}
+					],
 					"name": "cabello",
 					"polys": 2562,
 					"verts": 2023
@@ -190,6 +316,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2306,
+							"texid": 2
+						}
+					],
 					"name": "cabello2",
 					"polys": 2306,
 					"verts": 1852
@@ -200,6 +332,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1251,
+							"texid": 15
+						}
+					],
 					"name": "head",
 					"polys": 1251,
 					"verts": 801
@@ -210,6 +348,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 486,
+							"texid": 11
+						}, 
+						{
+							"polys": 236,
+							"texid": 16
+						}, 
+						{
+							"polys": 992,
+							"texid": 17
+						}
+					],
 					"name": "varita",
 					"polys": 1714,
 					"verts": 899

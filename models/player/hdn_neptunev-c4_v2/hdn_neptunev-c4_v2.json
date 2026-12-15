@@ -4,6 +4,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1012,
+							"texid": 0
+						}, 
+						{
+							"polys": 466,
+							"texid": 1
+						}, 
+						{
+							"polys": 280,
+							"texid": 2
+						}
+					],
 					"name": "head_nepv",
 					"polys": 1758,
 					"verts": 910
@@ -14,6 +28,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2922,
+							"texid": 3
+						}
+					],
 					"name": "body_nepv",
 					"polys": 2922,
 					"verts": 1528
@@ -24,6 +44,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2248,
+							"texid": 3
+						}, 
+						{
+							"polys": 1,
+							"texid": 4
+						}
+					],
 					"name": "body1_nepv",
 					"polys": 2249,
 					"verts": 1122
@@ -34,6 +64,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2886,
+							"texid": 3
+						}
+					],
 					"name": "body2_nepv",
 					"polys": 2886,
 					"verts": 1462
@@ -44,6 +80,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1952,
+							"texid": 3
+						}
+					],
 					"name": "body3_nepv",
 					"polys": 1952,
 					"verts": 651
@@ -54,6 +96,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3225,
+							"texid": 1
+						}
+					],
 					"name": "Hair_nepv",
 					"polys": 3225,
 					"verts": 1630

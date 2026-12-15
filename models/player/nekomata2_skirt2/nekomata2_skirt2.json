@@ -25,6 +25,56 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 914,
+							"texid": 0
+						}, 
+						{
+							"polys": 284,
+							"texid": 1
+						}, 
+						{
+							"polys": 131,
+							"texid": 2
+						}, 
+						{
+							"polys": 520,
+							"texid": 3
+						}, 
+						{
+							"polys": 383,
+							"texid": 4
+						}, 
+						{
+							"polys": 701,
+							"texid": 5
+						}, 
+						{
+							"polys": 836,
+							"texid": 6
+						}, 
+						{
+							"polys": 128,
+							"texid": 7
+						}, 
+						{
+							"polys": 8,
+							"texid": 8
+						}, 
+						{
+							"polys": 48,
+							"texid": 9
+						}, 
+						{
+							"polys": 24,
+							"texid": 10
+						}, 
+						{
+							"polys": 145,
+							"texid": 11
+						}
+					],
 					"name": "nekmeita",
 					"polys": 4122,
 					"verts": 1989

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 292,
+							"texid": 0
+						}, 
+						{
+							"polys": 215,
+							"texid": 1
+						}
+					],
 					"name": "k43_body",
 					"polys": 507,
 					"verts": 249
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 162,
+							"texid": 2
+						}
+					],
 					"name": "helmet",
 					"polys": 162,
 					"verts": 66
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 346,
+							"texid": 3
+						}
+					],
 					"name": "head1",
 					"polys": 346,
 					"verts": 197
@@ -55,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 60,
+							"texid": 1
+						}, 
+						{
+							"polys": 82,
+							"texid": 0
+						}
+					],
 					"name": "k43_gear",
 					"polys": 142,
 					"verts": 87

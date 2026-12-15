@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1617,
+							"texid": 0
+						}
+					],
 					"name": "gina_ref",
 					"polys": 1617,
 					"verts": 738

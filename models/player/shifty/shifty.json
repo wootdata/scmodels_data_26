@@ -20,6 +20,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 301,
+							"texid": 0
+						}, 
+						{
+							"polys": 881,
+							"texid": 1
+						}, 
+						{
+							"polys": 286,
+							"texid": 2
+						}, 
+						{
+							"polys": 34,
+							"texid": 3
+						}, 
+						{
+							"polys": 100,
+							"texid": 4
+						}, 
+						{
+							"polys": 2,
+							"texid": 5
+						}, 
+						{
+							"polys": 834,
+							"texid": 6
+						}, 
+						{
+							"polys": 54,
+							"texid": 7
+						}, 
+						{
+							"polys": 184,
+							"texid": 8
+						}, 
+						{
+							"polys": 94,
+							"texid": 9
+						}
+					],
 					"name": "dm_barney1",
 					"polys": 2770,
 					"verts": 1568

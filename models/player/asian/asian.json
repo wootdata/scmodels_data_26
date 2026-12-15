@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 320,
+							"texid": 0
+						}, 
+						{
+							"polys": 148,
+							"texid": 1
+						}, 
+						{
+							"polys": 20,
+							"texid": 2
+						}, 
+						{
+							"polys": 1010,
+							"texid": 3
+						}, 
+						{
+							"polys": 468,
+							"texid": 4
+						}
+					],
 					"name": "asian",
 					"polys": 1966,
 					"verts": 1018

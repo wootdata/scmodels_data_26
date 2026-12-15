@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1278,
+							"texid": 0
+						}
+					],
 					"name": "larrypt1",
 					"polys": 1278,
 					"verts": 658
@@ -35,6 +41,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 216,
+							"texid": 1
+						}, 
+						{
+							"polys": 220,
+							"texid": 2
+						}, 
+						{
+							"polys": 2176,
+							"texid": 3
+						}
+					],
 					"name": "larrypt2alt",
 					"polys": 2612,
 					"verts": 1368

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 96,
+							"texid": 0
+						}, 
+						{
+							"polys": 12,
+							"texid": 1
+						}
+					],
 					"name": "GF_Sass_2",
 					"polys": 108,
 					"verts": 69
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 640,
+							"texid": 0
+						}
+					],
 					"name": "GF_Sass_1a",
 					"polys": 640,
 					"verts": 386
@@ -45,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 28,
+							"texid": 0
+						}, 
+						{
+							"polys": 236,
+							"texid": 2
+						}
+					],
 					"name": "Hood",
 					"polys": 264,
 					"verts": 169
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 538,
+							"texid": 3
+						}
+					],
 					"name": "Sass",
 					"polys": 538,
 					"verts": 321

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1378,
+							"texid": 0
+						}, 
+						{
+							"polys": 826,
+							"texid": 1
+						}
+					],
 					"name": "hinata2",
 					"polys": 2204,
 					"verts": 1126

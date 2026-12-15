@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 346,
+							"texid": 0
+						}, 
+						{
+							"polys": 82,
+							"texid": 1
+						}
+					],
 					"name": "HL_Gus_Ref",
 					"polys": 428,
 					"verts": 224

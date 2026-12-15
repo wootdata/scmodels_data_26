@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 603,
+							"texid": 0
+						}, 
+						{
+							"polys": 128,
+							"texid": 1
+						}, 
+						{
+							"polys": 316,
+							"texid": 2
+						}
+					],
 					"name": "py1",
 					"polys": 1047,
 					"verts": 534
@@ -35,6 +49,60 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 48,
+							"texid": 3
+						}, 
+						{
+							"polys": 88,
+							"texid": 4
+						}, 
+						{
+							"polys": 170,
+							"texid": 5
+						}, 
+						{
+							"polys": 168,
+							"texid": 6
+						}, 
+						{
+							"polys": 64,
+							"texid": 7
+						}, 
+						{
+							"polys": 1116,
+							"texid": 8
+						}, 
+						{
+							"polys": 400,
+							"texid": 9
+						}, 
+						{
+							"polys": 150,
+							"texid": 10
+						}, 
+						{
+							"polys": 156,
+							"texid": 11
+						}, 
+						{
+							"polys": 18,
+							"texid": 12
+						}, 
+						{
+							"polys": 346,
+							"texid": 13
+						}, 
+						{
+							"polys": 154,
+							"texid": 14
+						}, 
+						{
+							"polys": 68,
+							"texid": 15
+						}
+					],
 					"name": "py2",
 					"polys": 2946,
 					"verts": 1561
@@ -45,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3456,
+							"texid": 16
+						}
+					],
 					"name": "py6",
 					"polys": 3456,
 					"verts": 1249
@@ -55,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 5246,
+							"texid": 16
+						}
+					],
 					"name": "py5",
 					"polys": 5246,
 					"verts": 1792

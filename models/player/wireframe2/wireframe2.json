@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 604,
+							"texid": 0
+						}, 
+						{
+							"polys": 508,
+							"texid": 1
+						}, 
+						{
+							"polys": 64,
+							"texid": 2
+						}, 
+						{
+							"polys": 800,
+							"texid": 3
+						}
+					],
 					"name": "Player_Model_WireFrame_Legs",
 					"polys": 1976,
 					"verts": 1101
@@ -35,6 +53,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 471,
+							"texid": 4
+						}, 
+						{
+							"polys": 62,
+							"texid": 5
+						}, 
+						{
+							"polys": 463,
+							"texid": 6
+						}, 
+						{
+							"polys": 448,
+							"texid": 7
+						}, 
+						{
+							"polys": 96,
+							"texid": 2
+						}, 
+						{
+							"polys": 1040,
+							"texid": 3
+						}
+					],
 					"name": "Player_Model_WireFrame_Body",
 					"polys": 2580,
 					"verts": 1397

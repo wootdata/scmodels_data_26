@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 766,
+							"texid": 0
+						}
+					],
 					"name": "Punisher",
 					"polys": 766,
 					"verts": 386

@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 368,
+							"texid": 0
+						}, 
+						{
+							"polys": 198,
+							"texid": 1
+						}, 
+						{
+							"polys": 264,
+							"texid": 2
+						}, 
+						{
+							"polys": 1051,
+							"texid": 3
+						}, 
+						{
+							"polys": 27,
+							"texid": 4
+						}
+					],
 					"name": "wesker",
 					"polys": 1908,
 					"verts": 979

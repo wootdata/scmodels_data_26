@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 992,
+							"texid": 0
+						}, 
+						{
+							"polys": 448,
+							"texid": 1
+						}, 
+						{
+							"polys": 639,
+							"texid": 2
+						}
+					],
 					"name": "old_torso",
 					"polys": 2079,
 					"verts": 1053
@@ -30,6 +44,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 248,
+							"texid": 1
+						}, 
+						{
+							"polys": 129,
+							"texid": 3
+						}, 
+						{
+							"polys": 22,
+							"texid": 4
+						}
+					],
 					"name": "gordon_helmet",
 					"polys": 399,
 					"verts": 212

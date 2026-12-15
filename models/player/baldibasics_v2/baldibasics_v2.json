@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2076,
+							"texid": 0
+						}, 
+						{
+							"polys": 36,
+							"texid": 1
+						}
+					],
 					"name": "Baldi",
 					"polys": 2112,
 					"verts": 1080

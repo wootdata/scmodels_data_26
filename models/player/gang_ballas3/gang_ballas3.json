@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1188,
+							"texid": 0
+						}
+					],
 					"name": "ballas3",
 					"polys": 1188,
 					"verts": 621

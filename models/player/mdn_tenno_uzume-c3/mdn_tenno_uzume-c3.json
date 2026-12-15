@@ -4,6 +4,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 288,
+							"texid": 0
+						}, 
+						{
+							"polys": 1004,
+							"texid": 1
+						}, 
+						{
+							"polys": 60,
+							"texid": 2
+						}, 
+						{
+							"polys": 312,
+							"texid": 3
+						}, 
+						{
+							"polys": 60,
+							"texid": 4
+						}, 
+						{
+							"polys": 312,
+							"texid": 5
+						}, 
+						{
+							"polys": 312,
+							"texid": 6
+						}, 
+						{
+							"polys": 312,
+							"texid": 7
+						}
+					],
 					"name": "Head",
 					"polys": 2660,
 					"verts": 1545
@@ -14,6 +48,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3182,
+							"texid": 8
+						}, 
+						{
+							"polys": 4,
+							"texid": 9
+						}
+					],
 					"name": "body",
 					"polys": 3186,
 					"verts": 1647
@@ -24,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2928,
+							"texid": 8
+						}
+					],
 					"name": "body1",
 					"polys": 2928,
 					"verts": 1081
@@ -34,6 +84,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2500,
+							"texid": 8
+						}
+					],
 					"name": "body2",
 					"polys": 2500,
 					"verts": 1334
@@ -44,6 +100,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2967,
+							"texid": 8
+						}, 
+						{
+							"polys": 238,
+							"texid": 9
+						}
+					],
 					"name": "legs",
 					"polys": 3205,
 					"verts": 1623
@@ -54,6 +120,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1248,
+							"texid": 8
+						}
+					],
 					"name": "skirt",
 					"polys": 1248,
 					"verts": 659
@@ -64,6 +136,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1488,
+							"texid": 10
+						}, 
+						{
+							"polys": 296,
+							"texid": 11
+						}, 
+						{
+							"polys": 1,
+							"texid": 12
+						}
+					],
 					"name": "Hair",
 					"polys": 1785,
 					"verts": 918
@@ -74,6 +160,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2822,
+							"texid": 10
+						}
+					],
 					"name": "Hair1",
 					"polys": 2822,
 					"verts": 1438

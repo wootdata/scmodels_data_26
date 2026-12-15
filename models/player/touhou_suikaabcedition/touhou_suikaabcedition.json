@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1702,
+							"texid": 0
+						}
+					],
 					"name": "suika_lian",
 					"polys": 1702,
 					"verts": 898
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3178,
+							"texid": 1
+						}
+					],
 					"name": "suika_fa",
 					"polys": 3178,
 					"verts": 1780
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 758,
+							"texid": 0
+						}
+					],
 					"name": "suika_yan",
 					"polys": 758,
 					"verts": 516
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1480,
+							"texid": 2
+						}
+					],
 					"name": "suika_hornsbow",
 					"polys": 1480,
 					"verts": 821
@@ -65,6 +89,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1708,
+							"texid": 3
+						}, 
+						{
+							"polys": 376,
+							"texid": 4
+						}, 
+						{
+							"polys": 600,
+							"texid": 2
+						}
+					],
 					"name": "suika_armslegs",
 					"polys": 2684,
 					"verts": 1451
@@ -75,6 +113,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 30,
+							"texid": 5
+						}, 
+						{
+							"polys": 1182,
+							"texid": 2
+						}
+					],
 					"name": "suika_body",
 					"polys": 1212,
 					"verts": 767
@@ -85,6 +133,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1868,
+							"texid": 6
+						}
+					],
 					"name": "suika_skirt",
 					"polys": 1868,
 					"verts": 948
@@ -95,6 +149,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 224,
+							"texid": 7
+						}
+					],
 					"name": "suika_glow",
 					"polys": 224,
 					"verts": 130
@@ -105,6 +165,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 920,
+							"texid": 8
+						}, 
+						{
+							"polys": 4,
+							"texid": 9
+						}, 
+						{
+							"polys": 112,
+							"texid": 10
+						}
+					],
 					"name": "suika_acc1",
 					"polys": 1036,
 					"verts": 525
@@ -115,6 +189,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 879,
+							"texid": 11
+						}, 
+						{
+							"polys": 716,
+							"texid": 8
+						}, 
+						{
+							"polys": 12,
+							"texid": 12
+						}
+					],
 					"name": "suika_acc2",
 					"polys": 1607,
 					"verts": 839
@@ -125,6 +213,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1288,
+							"texid": 2
+						}, 
+						{
+							"polys": 80,
+							"texid": 5
+						}, 
+						{
+							"polys": 136,
+							"texid": 13
+						}
+					],
 					"name": "suika_shoes",
 					"polys": 1504,
 					"verts": 930

@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1768,
+							"texid": 0
+						}, 
+						{
+							"polys": 727,
+							"texid": 1
+						}, 
+						{
+							"polys": 82,
+							"texid": 2
+						}
+					],
 					"name": "sdanny",
 					"polys": 2577,
 					"verts": 1335

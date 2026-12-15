@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1030,
+							"texid": 0
+						}
+					],
 					"name": "androgyknight",
 					"polys": 1030,
 					"verts": 517
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1030,
+							"texid": 0
+						}
+					],
 					"name": "androgyknight_2",
 					"polys": 1030,
 					"verts": 517
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1030,
+							"texid": 0
+						}
+					],
 					"name": "androgyknight_3",
 					"polys": 1030,
 					"verts": 517

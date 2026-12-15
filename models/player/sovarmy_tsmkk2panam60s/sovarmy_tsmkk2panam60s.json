@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 460,
+							"texid": 0
+						}, 
+						{
+							"polys": 1018,
+							"texid": 1
+						}, 
+						{
+							"polys": 253,
+							"texid": 2
+						}, 
+						{
+							"polys": 276,
+							"texid": 3
+						}, 
+						{
+							"polys": 1578,
+							"texid": 4
+						}, 
+						{
+							"polys": 91,
+							"texid": 5
+						}
+					],
 					"name": "mercenary",
 					"polys": 3676,
 					"verts": 1987
@@ -35,6 +61,7 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "Knives",
 					"polys": 0,
 					"verts": 0

@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 434,
+							"texid": 0
+						}, 
+						{
+							"polys": 86,
+							"texid": 1
+						}, 
+						{
+							"polys": 2570,
+							"texid": 2
+						}
+					],
 					"name": "face",
 					"polys": 3090,
 					"verts": 1737
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2405,
+							"texid": 3
+						}
+					],
 					"name": "body",
 					"polys": 2405,
 					"verts": 1255
@@ -45,6 +65,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2292,
+							"texid": 3
+						}, 
+						{
+							"polys": 228,
+							"texid": 2
+						}
+					],
 					"name": "body1",
 					"polys": 2520,
 					"verts": 1353
@@ -55,6 +85,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1394,
+							"texid": 4
+						}, 
+						{
+							"polys": 1562,
+							"texid": 3
+						}
+					],
 					"name": "body2",
 					"polys": 2956,
 					"verts": 1521
@@ -65,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1578,
+							"texid": 3
+						}
+					],
 					"name": "body3",
 					"polys": 1578,
 					"verts": 743
@@ -75,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 568,
+							"texid": 3
+						}
+					],
 					"name": "acce",
 					"polys": 568,
 					"verts": 294
@@ -85,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1084,
+							"texid": 5
+						}
+					],
 					"name": "Hairb2",
 					"polys": 1084,
 					"verts": 581
@@ -95,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3522,
+							"texid": 5
+						}
+					],
 					"name": "Hairb",
 					"polys": 3522,
 					"verts": 1774

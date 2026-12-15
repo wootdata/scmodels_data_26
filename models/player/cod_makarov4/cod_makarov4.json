@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2741,
+							"texid": 0
+						}
+					],
 					"name": "scbody",
 					"polys": 2741,
 					"verts": 1422
@@ -35,6 +41,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 230,
+							"texid": 1
+						}, 
+						{
+							"polys": 144,
+							"texid": 2
+						}, 
+						{
+							"polys": 1522,
+							"texid": 3
+						}
+					],
 					"name": "schelmet",
 					"polys": 1896,
 					"verts": 990
@@ -45,6 +65,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2650,
+							"texid": 4
+						}
+					],
 					"name": "scgear",
 					"polys": 2650,
 					"verts": 1556
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1318,
+							"texid": 5
+						}
+					],
 					"name": "sclegs",
 					"polys": 1318,
 					"verts": 684

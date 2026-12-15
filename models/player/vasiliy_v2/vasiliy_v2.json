@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 384,
+							"texid": 0
+						}, 
+						{
+							"polys": 312,
+							"texid": 1
+						}, 
+						{
+							"polys": 184,
+							"texid": 2
+						}, 
+						{
+							"polys": 354,
+							"texid": 3
+						}
+					],
 					"name": "vasiliy_body",
 					"polys": 1234,
 					"verts": 640
@@ -35,6 +53,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 316,
+							"texid": 4
+						}, 
+						{
+							"polys": 20,
+							"texid": 5
+						}, 
+						{
+							"polys": 821,
+							"texid": 6
+						}, 
+						{
+							"polys": 540,
+							"texid": 7
+						}, 
+						{
+							"polys": 592,
+							"texid": 8
+						}, 
+						{
+							"polys": 592,
+							"texid": 9
+						}
+					],
 					"name": "vasiliy_head",
 					"polys": 2881,
 					"verts": 1502

@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 262,
+							"texid": 0
+						}, 
+						{
+							"polys": 497,
+							"texid": 1
+						}, 
+						{
+							"polys": 156,
+							"texid": 2
+						}
+					],
 					"name": "Iron-Man",
 					"polys": 915,
 					"verts": 501

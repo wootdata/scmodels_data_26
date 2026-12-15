@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1634,
+							"texid": 0
+						}, 
+						{
+							"polys": 174,
+							"texid": 1
+						}, 
+						{
+							"polys": 39,
+							"texid": 2
+						}
+					],
 					"name": "Head",
 					"polys": 1847,
 					"verts": 1038
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1052,
+							"texid": 1
+						}
+					],
 					"name": "LArm",
 					"polys": 1052,
 					"verts": 552
@@ -45,6 +65,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 929,
+							"texid": 1
+						}
+					],
 					"name": "RArm",
 					"polys": 929,
 					"verts": 484
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1765,
+							"texid": 1
+						}
+					],
 					"name": "RHand",
 					"polys": 1765,
 					"verts": 931
@@ -65,6 +97,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1882,
+							"texid": 1
+						}, 
+						{
+							"polys": 5,
+							"texid": 0
+						}
+					],
 					"name": "LHand",
 					"polys": 1887,
 					"verts": 1009
@@ -75,6 +117,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1816,
+							"texid": 2
+						}
+					],
 					"name": "Hair",
 					"polys": 1816,
 					"verts": 935
@@ -85,6 +133,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1332,
+							"texid": 1
+						}
+					],
 					"name": "Torso",
 					"polys": 1332,
 					"verts": 754
@@ -95,6 +149,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1330,
+							"texid": 1
+						}
+					],
 					"name": "LLeg",
 					"polys": 1330,
 					"verts": 696
@@ -105,6 +165,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1271,
+							"texid": 1
+						}
+					],
 					"name": "RLeg",
 					"polys": 1271,
 					"verts": 667
@@ -115,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1213,
+							"texid": 1
+						}
+					],
 					"name": "Collection",
 					"polys": 1213,
 					"verts": 661
@@ -125,6 +197,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1178,
+							"texid": 1
+						}
+					],
 					"name": "Bands",
 					"polys": 1178,
 					"verts": 661
@@ -135,6 +213,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 895,
+							"texid": 1
+						}
+					],
 					"name": "Pants",
 					"polys": 895,
 					"verts": 535

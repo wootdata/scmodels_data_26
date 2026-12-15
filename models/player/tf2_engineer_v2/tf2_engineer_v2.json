@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 575,
+							"texid": 0
+						}, 
+						{
+							"polys": 46,
+							"texid": 1
+						}
+					],
 					"name": "eng",
 					"polys": 621,
 					"verts": 337

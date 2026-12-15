@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1141,
+							"texid": 0
+						}, 
+						{
+							"polys": 264,
+							"texid": 1
+						}
+					],
 					"name": "re_succ_major_lie_rick_terror",
 					"polys": 1405,
 					"verts": 1038

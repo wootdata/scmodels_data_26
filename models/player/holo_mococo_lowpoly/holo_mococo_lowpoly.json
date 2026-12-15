@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 653,
+							"texid": 0
+						}
+					],
 					"name": "Mococo",
 					"polys": 653,
 					"verts": 369
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 32,
+							"texid": 0
+						}
+					],
 					"name": "Powergloves_Moco",
 					"polys": 32,
 					"verts": 18

@@ -25,6 +25,60 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 82,
+							"texid": 0
+						}, 
+						{
+							"polys": 22,
+							"texid": 1
+						}, 
+						{
+							"polys": 78,
+							"texid": 2
+						}, 
+						{
+							"polys": 33,
+							"texid": 3
+						}, 
+						{
+							"polys": 19,
+							"texid": 4
+						}, 
+						{
+							"polys": 32,
+							"texid": 5
+						}, 
+						{
+							"polys": 40,
+							"texid": 6
+						}, 
+						{
+							"polys": 25,
+							"texid": 7
+						}, 
+						{
+							"polys": 22,
+							"texid": 8
+						}, 
+						{
+							"polys": 25,
+							"texid": 9
+						}, 
+						{
+							"polys": 54,
+							"texid": 10
+						}, 
+						{
+							"polys": 6,
+							"texid": 11
+						}, 
+						{
+							"polys": 25,
+							"texid": 12
+						}
+					],
 					"name": "SMD/Body_Civilian",
 					"polys": 463,
 					"verts": 238
@@ -35,6 +89,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 55,
+							"texid": 13
+						}, 
+						{
+							"polys": 89,
+							"texid": 14
+						}, 
+						{
+							"polys": 6,
+							"texid": 9
+						}, 
+						{
+							"polys": 8,
+							"texid": 4
+						}
+					],
 					"name": "SMD/Head_Slick",
 					"polys": 158,
 					"verts": 91

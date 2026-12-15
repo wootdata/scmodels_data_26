@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1991,
+							"texid": 0
+						}
+					],
 					"name": "arm_L",
 					"polys": 1991,
 					"verts": 1032
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1991,
+							"texid": 0
+						}
+					],
 					"name": "arm_R",
 					"polys": 1991,
 					"verts": 1030
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2374,
+							"texid": 0
+						}
+					],
 					"name": "armor_L",
 					"polys": 2374,
 					"verts": 1219
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2374,
+							"texid": 0
+						}
+					],
 					"name": "armor_R",
 					"polys": 2374,
 					"verts": 1219
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1579,
+							"texid": 0
+						}
+					],
 					"name": "calf_L",
 					"polys": 1579,
 					"verts": 812
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1579,
+							"texid": 0
+						}
+					],
 					"name": "calf_R",
 					"polys": 1579,
 					"verts": 812
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 371,
+							"texid": 0
+						}
+					],
 					"name": "cape",
 					"polys": 371,
 					"verts": 192
@@ -95,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1248,
+							"texid": 0
+						}
+					],
 					"name": "chain",
 					"polys": 1248,
 					"verts": 624
@@ -105,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 981,
+							"texid": 0
+						}
+					],
 					"name": "foot_L",
 					"polys": 981,
 					"verts": 522
@@ -115,6 +169,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 982,
+							"texid": 0
+						}
+					],
 					"name": "foot_R",
 					"polys": 982,
 					"verts": 522
@@ -125,6 +185,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2048,
+							"texid": 1
+						}
+					],
 					"name": "hair",
 					"polys": 2048,
 					"verts": 1297
@@ -135,6 +201,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2048,
+							"texid": 1
+						}
+					],
 					"name": "head",
 					"polys": 2048,
 					"verts": 1234
@@ -145,6 +217,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 30,
+							"texid": 0
+						}
+					],
 					"name": "neck_end",
 					"polys": 30,
 					"verts": 30
@@ -155,6 +233,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1343,
+							"texid": 0
+						}
+					],
 					"name": "pelvis_L",
 					"polys": 1343,
 					"verts": 746
@@ -165,6 +249,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1357,
+							"texid": 0
+						}
+					],
 					"name": "pelvis_R",
 					"polys": 1357,
 					"verts": 753
@@ -175,6 +265,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1560,
+							"texid": 0
+						}
+					],
 					"name": "skirt_L",
 					"polys": 1560,
 					"verts": 816
@@ -185,6 +281,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1560,
+							"texid": 0
+						}
+					],
 					"name": "skirt_R",
 					"polys": 1560,
 					"verts": 816
@@ -195,6 +297,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1350,
+							"texid": 0
+						}
+					],
 					"name": "thigh_L",
 					"polys": 1350,
 					"verts": 540
@@ -205,6 +313,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 935,
+							"texid": 0
+						}
+					],
 					"name": "thigh_R",
 					"polys": 935,
 					"verts": 541
@@ -215,6 +329,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1275,
+							"texid": 0
+						}
+					],
 					"name": "torso_lower",
 					"polys": 1275,
 					"verts": 744
@@ -225,6 +345,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1723,
+							"texid": 0
+						}
+					],
 					"name": "torso_mid",
 					"polys": 1723,
 					"verts": 1006
@@ -235,6 +361,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1292,
+							"texid": 0
+						}
+					],
 					"name": "torso_upper_L",
 					"polys": 1292,
 					"verts": 745
@@ -245,6 +377,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1284,
+							"texid": 0
+						}
+					],
 					"name": "torso_upper_R",
 					"polys": 1284,
 					"verts": 736

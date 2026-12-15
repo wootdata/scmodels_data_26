@@ -25,6 +25,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 238,
+							"texid": 0
+						}, 
+						{
+							"polys": 386,
+							"texid": 1
+						}, 
+						{
+							"polys": 184,
+							"texid": 2
+						}, 
+						{
+							"polys": 812,
+							"texid": 3
+						}, 
+						{
+							"polys": 56,
+							"texid": 4
+						}, 
+						{
+							"polys": 516,
+							"texid": 5
+						}, 
+						{
+							"polys": 460,
+							"texid": 6
+						}, 
+						{
+							"polys": 20,
+							"texid": 7
+						}, 
+						{
+							"polys": 245,
+							"texid": 8
+						}, 
+						{
+							"polys": 36,
+							"texid": 9
+						}
+					],
 					"name": "grunt_gasmask_wht_ref1",
 					"polys": 2953,
 					"verts": 1607
@@ -35,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 54,
+							"texid": 10
+						}, 
+						{
+							"polys": 54,
+							"texid": 11
+						}
+					],
 					"name": "ZED",
 					"polys": 108,
 					"verts": 58
@@ -45,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 994,
+							"texid": 10
+						}
+					],
 					"name": "armor",
 					"polys": 994,
 					"verts": 544

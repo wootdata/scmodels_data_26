@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 436,
+							"texid": 0
+						}, 
+						{
+							"polys": 662,
+							"texid": 1
+						}, 
+						{
+							"polys": 780,
+							"texid": 2
+						}, 
+						{
+							"polys": 16,
+							"texid": 3
+						}, 
+						{
+							"polys": 16,
+							"texid": 4
+						}, 
+						{
+							"polys": 16,
+							"texid": 5
+						}, 
+						{
+							"polys": 16,
+							"texid": 6
+						}, 
+						{
+							"polys": 16,
+							"texid": 7
+						}, 
+						{
+							"polys": 16,
+							"texid": 8
+						}
+					],
 					"name": "d4miku",
 					"polys": 1974,
 					"verts": 1043

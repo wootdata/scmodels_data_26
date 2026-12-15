@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 992,
+							"texid": 0
+						}, 
+						{
+							"polys": 448,
+							"texid": 1
+						}, 
+						{
+							"polys": 639,
+							"texid": 2
+						}, 
+						{
+							"polys": 277,
+							"texid": 3
+						}, 
+						{
+							"polys": 120,
+							"texid": 4
+						}, 
+						{
+							"polys": 201,
+							"texid": 5
+						}, 
+						{
+							"polys": 172,
+							"texid": 6
+						}, 
+						{
+							"polys": 152,
+							"texid": 7
+						}, 
+						{
+							"polys": 384,
+							"texid": 8
+						}
+					],
 					"name": "sabre-torso",
 					"polys": 3385,
 					"verts": 1786
@@ -35,6 +73,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 362,
+							"texid": 9
+						}, 
+						{
+							"polys": 362,
+							"texid": 10
+						}
+					],
 					"name": "sabre-nades",
 					"polys": 724,
 					"verts": 384
@@ -45,6 +93,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 458,
+							"texid": 11
+						}, 
+						{
+							"polys": 100,
+							"texid": 12
+						}, 
+						{
+							"polys": 188,
+							"texid": 13
+						}
+					],
 					"name": "barney_head",
 					"polys": 746,
 					"verts": 431

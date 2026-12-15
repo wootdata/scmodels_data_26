@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 605,
+							"texid": 0
+						}
+					],
 					"name": "dummy",
 					"polys": 605,
 					"verts": 26
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 702,
+							"texid": 1
+						}, 
+						{
+							"polys": 526,
+							"texid": 2
+						}
+					],
 					"name": "marine_ref",
 					"polys": 1228,
 					"verts": 624

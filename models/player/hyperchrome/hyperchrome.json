@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 319,
+							"texid": 0
+						}, 
+						{
+							"polys": 456,
+							"texid": 1
+						}
+					],
 					"name": "ASwatSMD",
 					"polys": 775,
 					"verts": 470

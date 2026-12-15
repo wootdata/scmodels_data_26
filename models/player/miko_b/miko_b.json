@@ -20,6 +20,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 346,
+							"texid": 0
+						}, 
+						{
+							"polys": 284,
+							"texid": 1
+						}, 
+						{
+							"polys": 130,
+							"texid": 2
+						}, 
+						{
+							"polys": 721,
+							"texid": 3
+						}, 
+						{
+							"polys": 336,
+							"texid": 4
+						}, 
+						{
+							"polys": 234,
+							"texid": 5
+						}, 
+						{
+							"polys": 84,
+							"texid": 6
+						}, 
+						{
+							"polys": 36,
+							"texid": 7
+						}
+					],
 					"name": "Miko",
 					"polys": 2171,
 					"verts": 1231

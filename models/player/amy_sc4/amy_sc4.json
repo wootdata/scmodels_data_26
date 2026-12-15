@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2030,
+							"texid": 0
+						}, 
+						{
+							"polys": 24,
+							"texid": 1
+						}, 
+						{
+							"polys": 418,
+							"texid": 2
+						}, 
+						{
+							"polys": 16,
+							"texid": 3
+						}
+					],
 					"name": "Amy",
 					"polys": 2488,
 					"verts": 1329

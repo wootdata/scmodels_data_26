@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1090,
+							"texid": 0
+						}, 
+						{
+							"polys": 300,
+							"texid": 1
+						}
+					],
 					"name": "spetsnaz",
 					"polys": 1390,
 					"verts": 745

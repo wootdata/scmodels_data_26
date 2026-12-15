@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 468,
+							"texid": 0
+						}, 
+						{
+							"polys": 58,
+							"texid": 1
+						}, 
+						{
+							"polys": 233,
+							"texid": 2
+						}, 
+						{
+							"polys": 276,
+							"texid": 3
+						}, 
+						{
+							"polys": 25,
+							"texid": 4
+						}, 
+						{
+							"polys": 125,
+							"texid": 5
+						}, 
+						{
+							"polys": 180,
+							"texid": 6
+						}, 
+						{
+							"polys": 766,
+							"texid": 7
+						}
+					],
 					"name": "smith",
 					"polys": 2131,
 					"verts": 1127

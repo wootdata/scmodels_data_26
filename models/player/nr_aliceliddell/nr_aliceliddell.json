@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2403,
+							"texid": 0
+						}, 
+						{
+							"polys": 288,
+							"texid": 1
+						}
+					],
 					"name": "Alice_Hair",
 					"polys": 2691,
 					"verts": 1818
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2421,
+							"texid": 2
+						}
+					],
 					"name": "Alice_Head",
 					"polys": 2421,
 					"verts": 1247
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1890,
+							"texid": 2
+						}
+					],
 					"name": "Alice_Arms",
 					"polys": 1890,
 					"verts": 956
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2606,
+							"texid": 3
+						}
+					],
 					"name": "Alice_Body",
 					"polys": 2606,
 					"verts": 1389
@@ -65,6 +93,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 734,
+							"texid": 4
+						}, 
+						{
+							"polys": 1652,
+							"texid": 3
+						}
+					],
 					"name": "Alice_Legs",
 					"polys": 2386,
 					"verts": 1274

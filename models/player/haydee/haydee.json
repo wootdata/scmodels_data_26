@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2168,
+							"texid": 0
+						}
+					],
 					"name": "haydee_fingers_sd",
 					"polys": 2168,
 					"verts": 1204
@@ -35,6 +41,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 545,
+							"texid": 1
+						}, 
+						{
+							"polys": 519,
+							"texid": 0
+						}, 
+						{
+							"polys": 36,
+							"texid": 2
+						}
+					],
 					"name": "haydee_head_shoes_sd",
 					"polys": 1100,
 					"verts": 643
@@ -45,6 +65,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 187,
+							"texid": 0
+						}, 
+						{
+							"polys": 901,
+							"texid": 3
+						}, 
+						{
+							"polys": 1057,
+							"texid": 1
+						}
+					],
 					"name": "haydee_body_uvfixed",
 					"polys": 2145,
 					"verts": 1101
@@ -55,6 +89,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 435,
+							"texid": 1
+						}, 
+						{
+							"polys": 1004,
+							"texid": 0
+						}
+					],
 					"name": "haydee_arms_sd",
 					"polys": 1439,
 					"verts": 776
@@ -65,6 +109,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1143,
+							"texid": 4
+						}, 
+						{
+							"polys": 815,
+							"texid": 5
+						}
+					],
 					"name": "haydee_shine1_sd",
 					"polys": 1958,
 					"verts": 1016
@@ -75,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 435,
+							"texid": 5
+						}
+					],
 					"name": "haydee_shine2_sd",
 					"polys": 435,
 					"verts": 295
@@ -85,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 545,
+							"texid": 5
+						}
+					],
 					"name": "haydee_shine3_sd",
 					"polys": 545,
 					"verts": 330

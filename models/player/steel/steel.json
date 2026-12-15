@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 245,
+							"texid": 0
+						}, 
+						{
+							"polys": 290,
+							"texid": 1
+						}, 
+						{
+							"polys": 342,
+							"texid": 2
+						}
+					],
 					"name": "Grunt_Body_Reference",
 					"polys": 877,
 					"verts": 466
@@ -35,6 +49,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 516,
+							"texid": 3
+						}, 
+						{
+							"polys": 56,
+							"texid": 4
+						}, 
+						{
+							"polys": 550,
+							"texid": 5
+						}, 
+						{
+							"polys": 26,
+							"texid": 6
+						}
+					],
 					"name": "Grunt_Head_Steel",
 					"polys": 1148,
 					"verts": 653
@@ -45,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 122,
+							"texid": 7
+						}, 
+						{
+							"polys": 161,
+							"texid": 8
+						}
+					],
 					"name": "Grunt_Torso_Regular",
 					"polys": 283,
 					"verts": 155

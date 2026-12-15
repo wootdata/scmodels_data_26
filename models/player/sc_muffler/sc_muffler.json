@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 380,
+							"texid": 0
+						}, 
+						{
+							"polys": 731,
+							"texid": 1
+						}, 
+						{
+							"polys": 80,
+							"texid": 2
+						}, 
+						{
+							"polys": 582,
+							"texid": 3
+						}, 
+						{
+							"polys": 370,
+							"texid": 4
+						}, 
+						{
+							"polys": 144,
+							"texid": 5
+						}, 
+						{
+							"polys": 180,
+							"texid": 6
+						}, 
+						{
+							"polys": 2,
+							"texid": 7
+						}
+					],
 					"name": "SC_helmet_torso_ref",
 					"polys": 2469,
 					"verts": 1114
@@ -35,6 +69,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 130,
+							"texid": 3
+						}, 
+						{
+							"polys": 38,
+							"texid": 8
+						}, 
+						{
+							"polys": 22,
+							"texid": 9
+						}, 
+						{
+							"polys": 56,
+							"texid": 10
+						}, 
+						{
+							"polys": 28,
+							"texid": 11
+						}, 
+						{
+							"polys": 105,
+							"texid": 0
+						}
+					],
 					"name": "SC_helmet_head_ref",
 					"polys": 379,
 					"verts": 198
@@ -45,6 +105,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 22,
+							"texid": 12
+						}, 
+						{
+							"polys": 600,
+							"texid": 0
+						}, 
+						{
+							"polys": 210,
+							"texid": 3
+						}, 
+						{
+							"polys": 84,
+							"texid": 13
+						}
+					],
 					"name": "SC_male_legs_ref",
 					"polys": 916,
 					"verts": 509

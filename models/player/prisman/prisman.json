@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1188,
+							"texid": 0
+						}
+					],
 					"name": "prisman_ref",
 					"polys": 1188,
 					"verts": 642
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1188,
+							"texid": 1
+						}
+					],
 					"name": "prisman_chrome_ref",
 					"polys": 1188,
 					"verts": 642

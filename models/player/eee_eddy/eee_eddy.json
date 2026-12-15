@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1999,
+							"texid": 0
+						}
+					],
 					"name": "EDDYY",
 					"polys": 1999,
 					"verts": 1089

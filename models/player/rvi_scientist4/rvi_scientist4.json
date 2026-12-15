@@ -20,6 +20,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 82,
+							"texid": 0
+						}, 
+						{
+							"polys": 68,
+							"texid": 1
+						}, 
+						{
+							"polys": 120,
+							"texid": 2
+						}, 
+						{
+							"polys": 22,
+							"texid": 3
+						}, 
+						{
+							"polys": 50,
+							"texid": 4
+						}, 
+						{
+							"polys": 54,
+							"texid": 5
+						}, 
+						{
+							"polys": 26,
+							"texid": 6
+						}, 
+						{
+							"polys": 139,
+							"texid": 7
+						}, 
+						{
+							"polys": 204,
+							"texid": 8
+						}, 
+						{
+							"polys": 24,
+							"texid": 9
+						}, 
+						{
+							"polys": 48,
+							"texid": 10
+						}
+					],
 					"name": "SCIENTIST",
 					"polys": 837,
 					"verts": 407
@@ -30,6 +76,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 139,
+							"texid": 6
+						}
+					],
 					"name": "SCIENTIST_INSIDE",
 					"polys": 139,
 					"verts": 85
@@ -40,6 +92,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 104,
+							"texid": 11
+						}, 
+						{
+							"polys": 18,
+							"texid": 12
+						}, 
+						{
+							"polys": 64,
+							"texid": 13
+						}, 
+						{
+							"polys": 202,
+							"texid": 14
+						}
+					],
 					"name": "SCI_HEAD_SLICK",
 					"polys": 388,
 					"verts": 193

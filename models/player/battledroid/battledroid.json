@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 748,
+							"texid": 0
+						}
+					],
 					"name": "Bdroid_c",
 					"polys": 748,
 					"verts": 405

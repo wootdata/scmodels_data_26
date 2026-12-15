@@ -20,11 +20,27 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1135,
+							"texid": 0
+						}
+					],
 					"name": "marine_ref",
 					"polys": 1135,
 					"verts": 572
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 158,
+							"texid": 1
+						}, 
+						{
+							"polys": 1135,
+							"texid": 0
+						}
+					],
 					"name": "marine_jetpack",
 					"polys": 1293,
 					"verts": 662

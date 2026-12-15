@@ -25,6 +25,64 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 64,
+							"texid": 0
+						}, 
+						{
+							"polys": 130,
+							"texid": 1
+						}, 
+						{
+							"polys": 354,
+							"texid": 2
+						}, 
+						{
+							"polys": 282,
+							"texid": 3
+						}, 
+						{
+							"polys": 484,
+							"texid": 4
+						}, 
+						{
+							"polys": 332,
+							"texid": 5
+						}, 
+						{
+							"polys": 1096,
+							"texid": 6
+						}, 
+						{
+							"polys": 110,
+							"texid": 7
+						}, 
+						{
+							"polys": 120,
+							"texid": 8
+						}, 
+						{
+							"polys": 14,
+							"texid": 9
+						}, 
+						{
+							"polys": 8,
+							"texid": 10
+						}, 
+						{
+							"polys": 96,
+							"texid": 11
+						}, 
+						{
+							"polys": 180,
+							"texid": 12
+						}, 
+						{
+							"polys": 288,
+							"texid": 13
+						}
+					],
 					"name": "DCgign",
 					"polys": 3558,
 					"verts": 1967

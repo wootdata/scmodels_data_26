@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 470,
+							"texid": 0
+						}, 
+						{
+							"polys": 8,
+							"texid": 1
+						}, 
+						{
+							"polys": 96,
+							"texid": 2
+						}, 
+						{
+							"polys": 12,
+							"texid": 3
+						}, 
+						{
+							"polys": 48,
+							"texid": 4
+						}, 
+						{
+							"polys": 8,
+							"texid": 5
+						}
+					],
 					"name": "css_cs_ref",
 					"polys": 642,
 					"verts": 348
@@ -35,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 494,
+							"texid": 6
+						}, 
+						{
+							"polys": 219,
+							"texid": 7
+						}
+					],
 					"name": "carter",
 					"polys": 713,
 					"verts": 403
@@ -45,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 8
+						}
+					],
 					"name": "arms",
 					"polys": 448,
 					"verts": 226
@@ -55,6 +97,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 96,
+							"texid": 9
+						}, 
+						{
+							"polys": 4,
+							"texid": 10
+						}
+					],
 					"name": "css_cs_ref1",
 					"polys": 100,
 					"verts": 62

@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 911,
+							"texid": 0
+						}, 
+						{
+							"polys": 273,
+							"texid": 1
+						}, 
+						{
+							"polys": 178,
+							"texid": 2
+						}
+					],
 					"name": "ssjgoku",
 					"polys": 1362,
 					"verts": 539

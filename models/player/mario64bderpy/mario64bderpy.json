@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 276,
+							"texid": 0
+						}, 
+						{
+							"polys": 92,
+							"texid": 1
+						}, 
+						{
+							"polys": 24,
+							"texid": 2
+						}, 
+						{
+							"polys": 8,
+							"texid": 3
+						}, 
+						{
+							"polys": 402,
+							"texid": 4
+						}, 
+						{
+							"polys": 164,
+							"texid": 5
+						}, 
+						{
+							"polys": 92,
+							"texid": 6
+						}, 
+						{
+							"polys": 12,
+							"texid": 7
+						}
+					],
 					"name": "MARIO",
 					"polys": 1070,
 					"verts": 465

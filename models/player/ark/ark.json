@@ -4,16 +4,34 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 0
+						}
+					],
 					"name": "cg1",
 					"polys": 12,
 					"verts": 8
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 1
+						}
+					],
 					"name": "cg2",
 					"polys": 12,
 					"verts": 8
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 2
+						}
+					],
 					"name": "cg3",
 					"polys": 12,
 					"verts": 8

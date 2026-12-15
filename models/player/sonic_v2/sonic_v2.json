@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1965,
+							"texid": 0
+						}, 
+						{
+							"polys": 34,
+							"texid": 1
+						}, 
+						{
+							"polys": 374,
+							"texid": 2
+						}, 
+						{
+							"polys": 24,
+							"texid": 3
+						}
+					],
 					"name": "sonic_nohands",
 					"polys": 2397,
 					"verts": 1283

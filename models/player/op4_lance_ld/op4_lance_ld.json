@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 42,
+							"texid": 0
+						}, 
+						{
+							"polys": 197,
+							"texid": 1
+						}, 
+						{
+							"polys": 56,
+							"texid": 2
+						}, 
+						{
+							"polys": 109,
+							"texid": 3
+						}, 
+						{
+							"polys": 68,
+							"texid": 4
+						}, 
+						{
+							"polys": 62,
+							"texid": 5
+						}, 
+						{
+							"polys": 104,
+							"texid": 6
+						}
+					],
 					"name": "OP4_Lance_Ref",
 					"polys": 638,
 					"verts": 350

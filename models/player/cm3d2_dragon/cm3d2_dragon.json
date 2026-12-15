@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 332,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Dragon_Head",
 					"polys": 332,
 					"verts": 175
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2671,
+							"texid": 1
+						}, 
+						{
+							"polys": 160,
+							"texid": 2
+						}
+					],
 					"name": "CM3D2_Dragon_D_Face00",
 					"polys": 2831,
 					"verts": 1456
@@ -45,6 +61,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 352,
+							"texid": 3
+						}, 
+						{
+							"polys": 352,
+							"texid": 4
+						}, 
+						{
+							"polys": 704,
+							"texid": 5
+						}, 
+						{
+							"polys": 56,
+							"texid": 6
+						}, 
+						{
+							"polys": 215,
+							"texid": 7
+						}, 
+						{
+							"polys": 240,
+							"texid": 2
+						}
+					],
 					"name": "CM3D2_Dragon_D_Face01",
 					"polys": 1919,
 					"verts": 1161
@@ -55,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2831,
+							"texid": 8
+						}
+					],
 					"name": "CM3D2_Dragon_D_Face02",
 					"polys": 2831,
 					"verts": 1456
@@ -65,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2291,
+							"texid": 9
+						}
+					],
 					"name": "CM3D2_Dragon_D_HairB1",
 					"polys": 2291,
 					"verts": 1398
@@ -75,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2639,
+							"texid": 9
+						}
+					],
 					"name": "CM3D2_Dragon_D_HairB2",
 					"polys": 2639,
 					"verts": 1427
@@ -85,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2946,
+							"texid": 9
+						}
+					],
 					"name": "CM3D2_Dragon_D_HairB3",
 					"polys": 2946,
 					"verts": 1821
@@ -95,6 +161,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2410,
+							"texid": 9
+						}
+					],
 					"name": "CM3D2_Dragon_D_HairB4",
 					"polys": 2410,
 					"verts": 1356
@@ -105,6 +177,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2406,
+							"texid": 9
+						}
+					],
 					"name": "CM3D2_Dragon_D_HairB5",
 					"polys": 2406,
 					"verts": 1480
@@ -115,6 +193,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3453,
+							"texid": 10
+						}
+					],
 					"name": "CM3D2_Dragon_HairF",
 					"polys": 3453,
 					"verts": 1892
@@ -125,6 +209,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2600,
+							"texid": 10
+						}
+					],
 					"name": "CM3D2_Dragon_HairFL",
 					"polys": 2600,
 					"verts": 1380
@@ -135,6 +225,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2355,
+							"texid": 10
+						}
+					],
 					"name": "CM3D2_Dragon_HairFR",
 					"polys": 2355,
 					"verts": 1252
@@ -145,6 +241,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 596,
+							"texid": 11
+						}
+					],
 					"name": "CM3D2_Dragon_Horn",
 					"polys": 596,
 					"verts": 302
@@ -155,6 +257,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1789,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Dragon_Arm",
 					"polys": 1789,
 					"verts": 941
@@ -165,6 +273,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2513,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Dragon_LHand",
 					"polys": 2513,
 					"verts": 1263
@@ -175,6 +289,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2513,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Dragon_RHand",
 					"polys": 2513,
 					"verts": 1263
@@ -185,6 +305,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1410,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Dragon_Boobs",
 					"polys": 1410,
 					"verts": 727
@@ -195,6 +321,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 557,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Dragon_Body3",
 					"polys": 557,
 					"verts": 332
@@ -205,6 +337,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 384,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Dragon_Body2",
 					"polys": 384,
 					"verts": 228
@@ -215,6 +353,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 482,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Dragon_Body1",
 					"polys": 482,
 					"verts": 281
@@ -225,6 +369,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1810,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Dragon_Body0",
 					"polys": 1810,
 					"verts": 991
@@ -235,6 +385,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1030,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Dragon_Leg",
 					"polys": 1030,
 					"verts": 546
@@ -245,6 +401,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3455,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Dragon_LFoot",
 					"polys": 3455,
 					"verts": 1735
@@ -255,6 +417,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3455,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Dragon_RFoot",
 					"polys": 3455,
 					"verts": 1735
@@ -265,6 +433,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 134,
+							"texid": 12
+						}
+					],
 					"name": "CM3D2_Dragon_D_Tail",
 					"polys": 134,
 					"verts": 72
@@ -275,6 +449,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 620,
+							"texid": 13
+						}
+					],
 					"name": "CM3D2_Dragon_D_wing",
 					"polys": 620,
 					"verts": 390
@@ -285,6 +465,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 630,
+							"texid": 14
+						}
+					],
 					"name": "CM3D2_Dragon_Nail00",
 					"polys": 630,
 					"verts": 448
@@ -295,6 +481,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 415,
+							"texid": 14
+						}
+					],
 					"name": "CM3D2_Dragon_Nail01",
 					"polys": 415,
 					"verts": 276
@@ -305,6 +497,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 414,
+							"texid": 14
+						}
+					],
 					"name": "CM3D2_Dragon_Nail02",
 					"polys": 414,
 					"verts": 276
@@ -315,6 +513,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 336,
+							"texid": 15
+						}
+					],
 					"name": "CM3D2_Dragon_Choker",
 					"polys": 336,
 					"verts": 172
@@ -325,6 +529,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1012,
+							"texid": 16
+						}, 
+						{
+							"polys": 1424,
+							"texid": 17
+						}
+					],
 					"name": "CM3D2_Dragon_D_bikini",
 					"polys": 2436,
 					"verts": 1490
@@ -335,6 +549,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2070,
+							"texid": 18
+						}
+					],
 					"name": "CM3D2_Dragon_Lboots",
 					"polys": 2070,
 					"verts": 1111
@@ -345,6 +565,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2070,
+							"texid": 18
+						}
+					],
 					"name": "CM3D2_Dragon_Rboots",
 					"polys": 2070,
 					"verts": 1111

@@ -20,6 +20,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 198,
+							"texid": 0
+						}, 
+						{
+							"polys": 1086,
+							"texid": 1
+						}, 
+						{
+							"polys": 158,
+							"texid": 2
+						}, 
+						{
+							"polys": 158,
+							"texid": 3
+						}, 
+						{
+							"polys": 158,
+							"texid": 4
+						}, 
+						{
+							"polys": 158,
+							"texid": 5
+						}, 
+						{
+							"polys": 158,
+							"texid": 6
+						}, 
+						{
+							"polys": 108,
+							"texid": 7
+						}, 
+						{
+							"polys": 96,
+							"texid": 8
+						}
+					],
 					"name": "shii_miso_main",
 					"polys": 2278,
 					"verts": 1308
@@ -30,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 74,
+							"texid": 9
+						}
+					],
 					"name": "shii_miso_plastic",
 					"polys": 74,
 					"verts": 44

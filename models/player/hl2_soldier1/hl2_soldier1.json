@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 307,
+							"texid": 0
+						}, 
+						{
+							"polys": 297,
+							"texid": 1
+						}, 
+						{
+							"polys": 168,
+							"texid": 2
+						}, 
+						{
+							"polys": 689,
+							"texid": 3
+						}, 
+						{
+							"polys": 247,
+							"texid": 4
+						}, 
+						{
+							"polys": 14,
+							"texid": 5
+						}, 
+						{
+							"polys": 80,
+							"texid": 6
+						}
+					],
 					"name": "0b_combine",
 					"polys": 1802,
 					"verts": 918

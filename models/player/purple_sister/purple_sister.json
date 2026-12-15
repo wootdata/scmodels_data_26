@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3642,
+							"texid": 0
+						}
+					],
 					"name": "PurpleSister",
 					"polys": 3642,
 					"verts": 1861
@@ -30,6 +36,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 174,
+							"texid": 1
+						}, 
+						{
+							"polys": 2725,
+							"texid": 2
+						}
+					],
 					"name": "PurpleSister1",
 					"polys": 2899,
 					"verts": 1517
@@ -40,6 +56,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1422,
+							"texid": 3
+						}
+					],
 					"name": "PurpleSister2",
 					"polys": 1422,
 					"verts": 731
@@ -50,6 +72,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3592,
+							"texid": 0
+						}
+					],
 					"name": "PurpleSister3",
 					"polys": 3592,
 					"verts": 1812
@@ -60,6 +88,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 982,
+							"texid": 0
+						}
+					],
 					"name": "PurpleSister4",
 					"polys": 982,
 					"verts": 531
@@ -70,6 +104,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1745,
+							"texid": 2
+						}
+					],
 					"name": "PurpleSister5",
 					"polys": 1745,
 					"verts": 912
@@ -80,6 +120,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 578,
+							"texid": 0
+						}
+					],
 					"name": "PurpleSister6",
 					"polys": 578,
 					"verts": 323

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 552,
+							"texid": 0
+						}
+					],
 					"name": "bones",
 					"polys": 552,
 					"verts": 354

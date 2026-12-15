@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 554,
+							"texid": 0
+						}, 
+						{
+							"polys": 10,
+							"texid": 1
+						}
+					],
 					"name": "Helmet_Hi-ResDM1",
 					"polys": 564,
 					"verts": 293

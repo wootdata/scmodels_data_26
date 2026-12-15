@@ -20,6 +20,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 305,
+							"texid": 0
+						}, 
+						{
+							"polys": 152,
+							"texid": 1
+						}, 
+						{
+							"polys": 34,
+							"texid": 2
+						}, 
+						{
+							"polys": 114,
+							"texid": 3
+						}, 
+						{
+							"polys": 160,
+							"texid": 4
+						}, 
+						{
+							"polys": 72,
+							"texid": 5
+						}
+					],
 					"name": "template_guerilla",
 					"polys": 837,
 					"verts": 423
@@ -30,11 +56,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 36,
+							"texid": 6
+						}
+					],
 					"name": "template_arab_bomb",
 					"polys": 36,
 					"verts": 20

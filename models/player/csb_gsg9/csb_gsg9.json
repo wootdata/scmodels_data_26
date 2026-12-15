@@ -20,6 +20,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 206,
+							"texid": 0
+						}, 
+						{
+							"polys": 95,
+							"texid": 1
+						}, 
+						{
+							"polys": 32,
+							"texid": 2
+						}, 
+						{
+							"polys": 72,
+							"texid": 3
+						}, 
+						{
+							"polys": 154,
+							"texid": 4
+						}, 
+						{
+							"polys": 27,
+							"texid": 5
+						}, 
+						{
+							"polys": 86,
+							"texid": 6
+						}, 
+						{
+							"polys": 108,
+							"texid": 7
+						}
+					],
 					"name": "template_gsg9",
 					"polys": 780,
 					"verts": 403
@@ -30,11 +64,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 48,
+							"texid": 8
+						}
+					],
 					"name": "template_gsg9_pack",
 					"polys": 48,
 					"verts": 28

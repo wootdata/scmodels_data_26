@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 569,
+							"texid": 0
+						}
+					],
 					"name": "jb_high",
 					"polys": 569,
 					"verts": 299
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 569,
+							"texid": 0
+						}
+					],
 					"name": "jb_high",
 					"polys": 569,
 					"verts": 299

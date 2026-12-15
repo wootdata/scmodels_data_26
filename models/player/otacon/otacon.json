@@ -25,6 +25,132 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 8,
+							"texid": 0
+						}, 
+						{
+							"polys": 19,
+							"texid": 1
+						}, 
+						{
+							"polys": 16,
+							"texid": 2
+						}, 
+						{
+							"polys": 16,
+							"texid": 3
+						}, 
+						{
+							"polys": 10,
+							"texid": 4
+						}, 
+						{
+							"polys": 8,
+							"texid": 5
+						}, 
+						{
+							"polys": 9,
+							"texid": 6
+						}, 
+						{
+							"polys": 52,
+							"texid": 7
+						}, 
+						{
+							"polys": 8,
+							"texid": 8
+						}, 
+						{
+							"polys": 2,
+							"texid": 9
+						}, 
+						{
+							"polys": 12,
+							"texid": 10
+						}, 
+						{
+							"polys": 4,
+							"texid": 11
+						}, 
+						{
+							"polys": 4,
+							"texid": 12
+						}, 
+						{
+							"polys": 9,
+							"texid": 13
+						}, 
+						{
+							"polys": 4,
+							"texid": 14
+						}, 
+						{
+							"polys": 6,
+							"texid": 15
+						}, 
+						{
+							"polys": 4,
+							"texid": 16
+						}, 
+						{
+							"polys": 26,
+							"texid": 17
+						}, 
+						{
+							"polys": 14,
+							"texid": 18
+						}, 
+						{
+							"polys": 44,
+							"texid": 19
+						}, 
+						{
+							"polys": 4,
+							"texid": 20
+						}, 
+						{
+							"polys": 12,
+							"texid": 21
+						}, 
+						{
+							"polys": 49,
+							"texid": 22
+						}, 
+						{
+							"polys": 44,
+							"texid": 23
+						}, 
+						{
+							"polys": 14,
+							"texid": 24
+						}, 
+						{
+							"polys": 14,
+							"texid": 25
+						}, 
+						{
+							"polys": 14,
+							"texid": 26
+						}, 
+						{
+							"polys": 92,
+							"texid": 27
+						}, 
+						{
+							"polys": 42,
+							"texid": 28
+						}, 
+						{
+							"polys": 10,
+							"texid": 29
+						}, 
+						{
+							"polys": 60,
+							"texid": 30
+						}
+					],
 					"name": "otacon_reference",
 					"polys": 630,
 					"verts": 357

@@ -15,6 +15,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 193,
+							"texid": 0
+						}, 
+						{
+							"polys": 38,
+							"texid": 1
+						}, 
+						{
+							"polys": 84,
+							"texid": 2
+						}, 
+						{
+							"polys": 247,
+							"texid": 3
+						}
+					],
 					"name": "intro_saw",
 					"polys": 562,
 					"verts": 324
@@ -25,11 +43,18 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 138,
+							"texid": 4
+						}
+					],
 					"name": "MP5_reference",
 					"polys": 138,
 					"verts": 86
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0

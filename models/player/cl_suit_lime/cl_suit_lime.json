@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 482,
+							"texid": 0
+						}, 
+						{
+							"polys": 8,
+							"texid": 1
+						}, 
+						{
+							"polys": 376,
+							"texid": 2
+						}, 
+						{
+							"polys": 664,
+							"texid": 3
+						}, 
+						{
+							"polys": 20,
+							"texid": 4
+						}, 
+						{
+							"polys": 150,
+							"texid": 5
+						}, 
+						{
+							"polys": 72,
+							"texid": 6
+						}, 
+						{
+							"polys": 32,
+							"texid": 7
+						}
+					],
 					"name": "hazmat_playermodel_reference",
 					"polys": 1804,
 					"verts": 973

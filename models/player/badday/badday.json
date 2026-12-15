@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 235,
+							"texid": 0
+						}, 
+						{
+							"polys": 584,
+							"texid": 1
+						}
+					],
 					"name": "bad",
 					"polys": 819,
 					"verts": 443

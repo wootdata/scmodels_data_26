@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 161,
+							"texid": 0
+						}, 
+						{
+							"polys": 80,
+							"texid": 1
+						}, 
+						{
+							"polys": 3677,
+							"texid": 2
+						}
+					],
 					"name": "antigas",
 					"polys": 3918,
 					"verts": 2023
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 246,
+							"texid": 3
+						}
+					],
 					"name": "antigas_rukzak",
 					"polys": 246,
 					"verts": 125

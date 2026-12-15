@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 800,
+							"texid": 0
+						}, 
+						{
+							"polys": 324,
+							"texid": 1
+						}, 
+						{
+							"polys": 10,
+							"texid": 2
+						}, 
+						{
+							"polys": 566,
+							"texid": 3
+						}
+					],
 					"name": "Rin1",
 					"polys": 1700,
 					"verts": 918
@@ -35,6 +53,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 164,
+							"texid": 4
+						}, 
+						{
+							"polys": 486,
+							"texid": 5
+						}, 
+						{
+							"polys": 1336,
+							"texid": 6
+						}, 
+						{
+							"polys": 516,
+							"texid": 0
+						}, 
+						{
+							"polys": 171,
+							"texid": 2
+						}
+					],
 					"name": "Rin2",
 					"polys": 2673,
 					"verts": 1398
@@ -45,6 +85,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1092,
+							"texid": 6
+						}, 
+						{
+							"polys": 1132,
+							"texid": 0
+						}, 
+						{
+							"polys": 24,
+							"texid": 7
+						}, 
+						{
+							"polys": 160,
+							"texid": 8
+						}, 
+						{
+							"polys": 562,
+							"texid": 3
+						}, 
+						{
+							"polys": 496,
+							"texid": 9
+						}
+					],
 					"name": "Rin3",
 					"polys": 3466,
 					"verts": 1819
@@ -55,6 +121,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 48,
+							"texid": 10
+						}, 
+						{
+							"polys": 3361,
+							"texid": 2
+						}
+					],
 					"name": "Rin4",
 					"polys": 3409,
 					"verts": 1816
@@ -65,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2619,
+							"texid": 0
+						}
+					],
 					"name": "Rin5",
 					"polys": 2619,
 					"verts": 1573
@@ -75,6 +157,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 24,
+							"texid": 6
+						}, 
+						{
+							"polys": 48,
+							"texid": 11
+						}, 
+						{
+							"polys": 48,
+							"texid": 10
+						}, 
+						{
+							"polys": 2510,
+							"texid": 3
+						}, 
+						{
+							"polys": 560,
+							"texid": 9
+						}
+					],
 					"name": "Rin6",
 					"polys": 3190,
 					"verts": 1739
@@ -85,6 +189,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2899,
+							"texid": 0
+						}
+					],
 					"name": "Rin7",
 					"polys": 2899,
 					"verts": 1769
@@ -95,6 +205,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 301,
+							"texid": 6
+						}, 
+						{
+							"polys": 206,
+							"texid": 2
+						}, 
+						{
+							"polys": 2280,
+							"texid": 9
+						}
+					],
 					"name": "Rin8",
 					"polys": 2787,
 					"verts": 1442

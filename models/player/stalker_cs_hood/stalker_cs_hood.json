@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2108,
+							"texid": 0
+						}
+					],
 					"name": "clear_sky_path3_to_ApoStoL",
 					"polys": 2108,
 					"verts": 1086
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2460,
+							"texid": 0
+						}
+					],
 					"name": "clear_sky_path2_to_ApoStoL",
 					"polys": 2460,
 					"verts": 1266
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1812,
+							"texid": 0
+						}
+					],
 					"name": "clear_sky_path1_to_ApoStoL",
 					"polys": 1812,
 					"verts": 951

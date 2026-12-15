@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 0
+						}, 
+						{
+							"polys": 992,
+							"texid": 1
+						}, 
+						{
+							"polys": 639,
+							"texid": 2
+						}, 
+						{
+							"polys": 452,
+							"texid": 3
+						}, 
+						{
+							"polys": 675,
+							"texid": 4
+						}
+					],
 					"name": "gordon_LOD0",
 					"polys": 3206,
 					"verts": 1694
@@ -35,6 +57,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1202,
+							"texid": 5
+						}, 
+						{
+							"polys": 656,
+							"texid": 6
+						}, 
+						{
+							"polys": 508,
+							"texid": 7
+						}, 
+						{
+							"polys": 516,
+							"texid": 8
+						}
+					],
 					"name": "gordon_LOD0GUNS",
 					"polys": 2882,
 					"verts": 1668
@@ -45,6 +85,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 480,
+							"texid": 9
+						}, 
+						{
+							"polys": 264,
+							"texid": 10
+						}, 
+						{
+							"polys": 54,
+							"texid": 11
+						}
+					],
 					"name": "gordon_LOD0HEAD",
 					"polys": 798,
 					"verts": 241

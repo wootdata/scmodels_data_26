@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1462,
+							"texid": 0
+						}, 
+						{
+							"polys": 4,
+							"texid": 1
+						}, 
+						{
+							"polys": 12,
+							"texid": 2
+						}, 
+						{
+							"polys": 640,
+							"texid": 3
+						}
+					],
 					"name": "ElegantforTS",
 					"polys": 2118,
 					"verts": 1199

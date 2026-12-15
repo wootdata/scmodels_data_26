@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1923,
+							"texid": 0
+						}
+					],
 					"name": "bandit_vet_ref",
 					"polys": 1923,
 					"verts": 972
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3171,
+							"texid": 0
+						}
+					],
 					"name": "bandit_vet_ref2",
 					"polys": 3171,
 					"verts": 1620

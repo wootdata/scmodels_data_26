@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 227,
+							"texid": 0
+						}, 
+						{
+							"polys": 1702,
+							"texid": 1
+						}
+					],
 					"name": "ugandan_knuckles",
 					"polys": 1929,
 					"verts": 1026

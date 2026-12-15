@@ -25,6 +25,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 63,
+							"texid": 0
+						}, 
+						{
+							"polys": 85,
+							"texid": 1
+						}, 
+						{
+							"polys": 33,
+							"texid": 2
+						}, 
+						{
+							"polys": 172,
+							"texid": 3
+						}, 
+						{
+							"polys": 52,
+							"texid": 4
+						}, 
+						{
+							"polys": 184,
+							"texid": 5
+						}, 
+						{
+							"polys": 50,
+							"texid": 6
+						}, 
+						{
+							"polys": 38,
+							"texid": 7
+						}, 
+						{
+							"polys": 56,
+							"texid": 8
+						}, 
+						{
+							"polys": 8,
+							"texid": 9
+						}, 
+						{
+							"polys": 40,
+							"texid": 10
+						}
+					],
 					"name": "skeleton",
 					"polys": 781,
 					"verts": 439

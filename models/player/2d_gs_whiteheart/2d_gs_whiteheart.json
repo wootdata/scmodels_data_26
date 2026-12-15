@@ -20,6 +20,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2,
+							"texid": 0
+						}, 
+						{
+							"polys": 12,
+							"texid": 1
+						}, 
+						{
+							"polys": 1,
+							"texid": 2
+						}, 
+						{
+							"polys": 2,
+							"texid": 3
+						}, 
+						{
+							"polys": 2,
+							"texid": 4
+						}, 
+						{
+							"polys": 2,
+							"texid": 5
+						}
+					],
 					"name": "helmetnew5",
 					"polys": 21,
 					"verts": 27

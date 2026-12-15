@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 0
+						}, 
+						{
+							"polys": 992,
+							"texid": 1
+						}, 
+						{
+							"polys": 639,
+							"texid": 2
+						}, 
+						{
+							"polys": 12,
+							"texid": 3
+						}, 
+						{
+							"polys": 64,
+							"texid": 4
+						}, 
+						{
+							"polys": 48,
+							"texid": 5
+						}
+					],
 					"name": "new",
 					"polys": 2203,
 					"verts": 1241
@@ -35,6 +61,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 734,
+							"texid": 6
+						}, 
+						{
+							"polys": 248,
+							"texid": 0
+						}, 
+						{
+							"polys": 129,
+							"texid": 7
+						}, 
+						{
+							"polys": 22,
+							"texid": 8
+						}
+					],
 					"name": "gordon_helmet",
 					"polys": 1133,
 					"verts": 612

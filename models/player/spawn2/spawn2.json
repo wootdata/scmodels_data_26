@@ -20,6 +20,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 151,
+							"texid": 0
+						}, 
+						{
+							"polys": 300,
+							"texid": 1
+						}, 
+						{
+							"polys": 224,
+							"texid": 2
+						}, 
+						{
+							"polys": 208,
+							"texid": 3
+						}, 
+						{
+							"polys": 252,
+							"texid": 4
+						}, 
+						{
+							"polys": 234,
+							"texid": 5
+						}
+					],
 					"name": "spawn",
 					"polys": 1369,
 					"verts": 885

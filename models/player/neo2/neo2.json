@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 789,
+							"texid": 0
+						}, 
+						{
+							"polys": 468,
+							"texid": 1
+						}, 
+						{
+							"polys": 576,
+							"texid": 2
+						}, 
+						{
+							"polys": 1208,
+							"texid": 3
+						}
+					],
 					"name": "theone",
 					"polys": 3041,
 					"verts": 1567

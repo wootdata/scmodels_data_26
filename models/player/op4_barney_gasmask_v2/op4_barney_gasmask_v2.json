@@ -25,6 +25,60 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 122,
+							"texid": 0
+						}, 
+						{
+							"polys": 161,
+							"texid": 1
+						}, 
+						{
+							"polys": 386,
+							"texid": 2
+						}, 
+						{
+							"polys": 238,
+							"texid": 3
+						}, 
+						{
+							"polys": 245,
+							"texid": 4
+						}, 
+						{
+							"polys": 56,
+							"texid": 5
+						}, 
+						{
+							"polys": 516,
+							"texid": 6
+						}, 
+						{
+							"polys": 442,
+							"texid": 7
+						}, 
+						{
+							"polys": 100,
+							"texid": 8
+						}, 
+						{
+							"polys": 92,
+							"texid": 9
+						}, 
+						{
+							"polys": 96,
+							"texid": 10
+						}, 
+						{
+							"polys": 812,
+							"texid": 11
+						}, 
+						{
+							"polys": 20,
+							"texid": 12
+						}
+					],
 					"name": "grunt_nerd_Slick_ref4",
 					"polys": 3286,
 					"verts": 1784

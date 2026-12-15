@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 464,
+							"texid": 0
+						}
+					],
 					"name": "Halo",
 					"polys": 464,
 					"verts": 232
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2041,
+							"texid": 1
+						}
+					],
 					"name": "Hair",
 					"polys": 2041,
 					"verts": 1080
@@ -45,6 +57,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 32,
+							"texid": 2
+						}, 
+						{
+							"polys": 702,
+							"texid": 3
+						}, 
+						{
+							"polys": 160,
+							"texid": 4
+						}
+					],
 					"name": "Face",
 					"polys": 894,
 					"verts": 564
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1907,
+							"texid": 5
+						}
+					],
 					"name": "Top",
 					"polys": 1907,
 					"verts": 998
@@ -65,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 602,
+							"texid": 5
+						}
+					],
 					"name": "Op",
 					"polys": 602,
 					"verts": 313
@@ -75,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 748,
+							"texid": 5
+						}
+					],
 					"name": "Leg",
 					"polys": 748,
 					"verts": 435
@@ -85,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 105,
+							"texid": 5
+						}
+					],
 					"name": "Skirt",
 					"polys": 105,
 					"verts": 75

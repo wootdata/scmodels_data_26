@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 616,
+							"texid": 0
+						}, 
+						{
+							"polys": 380,
+							"texid": 1
+						}, 
+						{
+							"polys": 36,
+							"texid": 2
+						}
+					],
 					"name": "Chocobo",
 					"polys": 1032,
 					"verts": 523

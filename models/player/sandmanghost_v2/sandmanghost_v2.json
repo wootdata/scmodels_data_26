@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 61,
+							"texid": 0
+						}, 
+						{
+							"polys": 610,
+							"texid": 1
+						}, 
+						{
+							"polys": 1741,
+							"texid": 2
+						}, 
+						{
+							"polys": 264,
+							"texid": 3
+						}, 
+						{
+							"polys": 276,
+							"texid": 4
+						}, 
+						{
+							"polys": 161,
+							"texid": 5
+						}, 
+						{
+							"polys": 16,
+							"texid": 6
+						}, 
+						{
+							"polys": 82,
+							"texid": 7
+						}
+					],
 					"name": "sandyman",
 					"polys": 3211,
 					"verts": 1676

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1768,
+							"texid": 0
+						}
+					],
 					"name": "exo_legs",
 					"polys": 1768,
 					"verts": 1066
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3329,
+							"texid": 0
+						}
+					],
 					"name": "exo_part1",
 					"polys": 3329,
 					"verts": 1923
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3067,
+							"texid": 0
+						}
+					],
 					"name": "exo_part2",
 					"polys": 3067,
 					"verts": 1776
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2178,
+							"texid": 0
+						}
+					],
 					"name": "exo_head",
 					"polys": 2178,
 					"verts": 1216

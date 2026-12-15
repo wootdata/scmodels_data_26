@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 42,
+							"texid": 0
+						}, 
+						{
+							"polys": 24,
+							"texid": 1
+						}, 
+						{
+							"polys": 2302,
+							"texid": 2
+						}
+					],
 					"name": "dspace_Lhead",
 					"polys": 2368,
 					"verts": 1219
@@ -35,6 +49,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 42,
+							"texid": 0
+						}, 
+						{
+							"polys": 24,
+							"texid": 1
+						}, 
+						{
+							"polys": 2273,
+							"texid": 2
+						}
+					],
 					"name": "dspace_Rhead",
 					"polys": 2339,
 					"verts": 1196
@@ -45,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2547,
+							"texid": 0
+						}
+					],
 					"name": "dspace_lbody",
 					"polys": 2547,
 					"verts": 1316
@@ -55,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2588,
+							"texid": 0
+						}
+					],
 					"name": "dspace_rbody",
 					"polys": 2588,
 					"verts": 1321
@@ -65,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3429,
+							"texid": 0
+						}
+					],
 					"name": "dspace_leg",
 					"polys": 3429,
 					"verts": 1714
@@ -75,6 +121,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2618,
+							"texid": 3
+						}, 
+						{
+							"polys": 328,
+							"texid": 0
+						}
+					],
 					"name": "dspace_armor",
 					"polys": 2946,
 					"verts": 1585
@@ -85,6 +141,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3485,
+							"texid": 0
+						}, 
+						{
+							"polys": 114,
+							"texid": 4
+						}
+					],
 					"name": "dspace_Rig",
 					"polys": 3599,
 					"verts": 1891
@@ -95,6 +161,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1558,
+							"texid": 0
+						}, 
+						{
+							"polys": 326,
+							"texid": 3
+						}
+					],
 					"name": "dspace_op",
 					"polys": 1884,
 					"verts": 964
@@ -105,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 562,
+							"texid": 5
+						}
+					],
 					"name": "dspace_glow_head",
 					"polys": 562,
 					"verts": 338
@@ -115,6 +197,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2547,
+							"texid": 6
+						}
+					],
 					"name": "dspace_glow_lbody",
 					"polys": 2547,
 					"verts": 1316
@@ -125,6 +213,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2588,
+							"texid": 6
+						}
+					],
 					"name": "dspace_glow_rbody",
 					"polys": 2588,
 					"verts": 1321
@@ -135,6 +229,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2618,
+							"texid": 6
+						}
+					],
 					"name": "dspace_glow_armor",
 					"polys": 2618,
 					"verts": 1413
@@ -145,6 +245,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 850,
+							"texid": 7
+						}
+					],
 					"name": "dspace_glow_rig",
 					"polys": 850,
 					"verts": 483
@@ -155,6 +261,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 177,
+							"texid": 7
+						}
+					],
 					"name": "dspace_glow_op",
 					"polys": 177,
 					"verts": 118

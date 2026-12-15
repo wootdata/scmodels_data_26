@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 316,
+							"texid": 0
+						}, 
+						{
+							"polys": 60,
+							"texid": 1
+						}, 
+						{
+							"polys": 63,
+							"texid": 2
+						}, 
+						{
+							"polys": 85,
+							"texid": 3
+						}, 
+						{
+							"polys": 12,
+							"texid": 4
+						}, 
+						{
+							"polys": 18,
+							"texid": 5
+						}, 
+						{
+							"polys": 12,
+							"texid": 6
+						}
+					],
 					"name": "skel_gman_reference",
 					"polys": 566,
 					"verts": 312

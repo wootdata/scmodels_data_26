@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 661,
+							"texid": 0
+						}, 
+						{
+							"polys": 335,
+							"texid": 1
+						}
+					],
 					"name": "preston_ref",
 					"polys": 996,
 					"verts": 538

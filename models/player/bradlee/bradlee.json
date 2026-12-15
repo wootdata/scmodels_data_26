@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 836,
+							"texid": 0
+						}
+					],
 					"name": "bun",
 					"polys": 836,
 					"verts": 507

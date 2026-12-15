@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 975,
+							"texid": 0
+						}
+					],
 					"name": "nicotine",
 					"polys": 975,
 					"verts": 488
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 975,
+							"texid": 0
+						}
+					],
 					"name": "nicotine",
 					"polys": 975,
 					"verts": 488

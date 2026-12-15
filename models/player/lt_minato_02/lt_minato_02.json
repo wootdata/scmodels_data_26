@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3642,
+							"texid": 0
+						}
+					],
 					"name": "BRS1",
 					"polys": 3642,
 					"verts": 2015
@@ -30,6 +36,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 430,
+							"texid": 1
+						}, 
+						{
+							"polys": 65,
+							"texid": 2
+						}, 
+						{
+							"polys": 16,
+							"texid": 3
+						}, 
+						{
+							"polys": 273,
+							"texid": 4
+						}
+					],
 					"name": "BRS2",
 					"polys": 784,
 					"verts": 510
@@ -40,6 +64,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 144,
+							"texid": 0
+						}
+					],
 					"name": "faceBRS",
 					"polys": 144,
 					"verts": 99

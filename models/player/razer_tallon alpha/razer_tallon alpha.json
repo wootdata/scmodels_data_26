@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 89,
+							"texid": 0
+						}, 
+						{
+							"polys": 378,
+							"texid": 1
+						}, 
+						{
+							"polys": 271,
+							"texid": 2
+						}
+					],
 					"name": "Razer Tallon",
 					"polys": 738,
 					"verts": 339

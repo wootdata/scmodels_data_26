@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 349,
+							"texid": 0
+						}, 
+						{
+							"polys": 1090,
+							"texid": 1
+						}
+					],
 					"name": "spet",
 					"polys": 1439,
 					"verts": 790

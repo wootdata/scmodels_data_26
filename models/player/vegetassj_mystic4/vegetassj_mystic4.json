@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 384,
+							"texid": 0
+						}, 
+						{
+							"polys": 420,
+							"texid": 1
+						}, 
+						{
+							"polys": 548,
+							"texid": 2
+						}, 
+						{
+							"polys": 506,
+							"texid": 3
+						}, 
+						{
+							"polys": 136,
+							"texid": 4
+						}, 
+						{
+							"polys": 718,
+							"texid": 5
+						}, 
+						{
+							"polys": 100,
+							"texid": 6
+						}
+					],
 					"name": "vegeta",
 					"polys": 2812,
 					"verts": 1450

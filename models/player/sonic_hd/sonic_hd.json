@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2636,
+							"texid": 0
+						}
+					],
 					"name": "sonic",
 					"polys": 2636,
 					"verts": 1357
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 700,
+							"texid": 1
+						}
+					],
 					"name": "sonic_2",
 					"polys": 700,
 					"verts": 406
@@ -40,6 +52,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2628,
+							"texid": 2
+						}, 
+						{
+							"polys": 344,
+							"texid": 3
+						}, 
+						{
+							"polys": 192,
+							"texid": 4
+						}, 
+						{
+							"polys": 372,
+							"texid": 5
+						}, 
+						{
+							"polys": 192,
+							"texid": 6
+						}
+					],
 					"name": "sonic_3",
 					"polys": 3728,
 					"verts": 1938

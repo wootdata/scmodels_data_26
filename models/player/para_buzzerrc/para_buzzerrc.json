@@ -20,6 +20,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 766,
+							"texid": 0
+						}, 
+						{
+							"polys": 736,
+							"texid": 1
+						}, 
+						{
+							"polys": 11,
+							"texid": 2
+						}, 
+						{
+							"polys": 680,
+							"texid": 3
+						}, 
+						{
+							"polys": 271,
+							"texid": 4
+						}
+					],
 					"name": "NPCSBUZZERC",
 					"polys": 2464,
 					"verts": 1295

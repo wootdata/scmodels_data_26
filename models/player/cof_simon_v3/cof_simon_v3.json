@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 714,
+							"texid": 0
+						}, 
+						{
+							"polys": 66,
+							"texid": 1
+						}, 
+						{
+							"polys": 28,
+							"texid": 2
+						}, 
+						{
+							"polys": 508,
+							"texid": 3
+						}, 
+						{
+							"polys": 492,
+							"texid": 4
+						}, 
+						{
+							"polys": 675,
+							"texid": 5
+						}, 
+						{
+							"polys": 226,
+							"texid": 6
+						}, 
+						{
+							"polys": 329,
+							"texid": 7
+						}
+					],
 					"name": "a_simon_new",
 					"polys": 3038,
 					"verts": 1541

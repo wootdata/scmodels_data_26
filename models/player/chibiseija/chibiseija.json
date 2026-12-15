@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3400,
+							"texid": 0
+						}
+					],
 					"name": "daeh",
 					"polys": 3400,
 					"verts": 1773
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 362,
+							"texid": 0
+						}, 
+						{
+							"polys": 88,
+							"texid": 1
+						}
+					],
 					"name": "ded",
 					"polys": 450,
 					"verts": 260
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2308,
+							"texid": 2
+						}
+					],
 					"name": "raih",
 					"polys": 2308,
 					"verts": 1298
@@ -55,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2028,
+							"texid": 1
+						}, 
+						{
+							"polys": 288,
+							"texid": 3
+						}
+					],
 					"name": "seye",
 					"polys": 2316,
 					"verts": 1422
@@ -65,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1488,
+							"texid": 0
+						}
+					],
 					"name": "smra",
 					"polys": 1488,
 					"verts": 758
@@ -75,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3400,
+							"texid": 4
+						}
+					],
 					"name": "sserd",
 					"polys": 3400,
 					"verts": 1830
@@ -85,6 +129,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1556,
+							"texid": 0
+						}, 
+						{
+							"polys": 244,
+							"texid": 4
+						}, 
+						{
+							"polys": 658,
+							"texid": 5
+						}
+					],
 					"name": "ydob",
 					"polys": 2458,
 					"verts": 1325
@@ -95,6 +153,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 112,
+							"texid": 6
+						}, 
+						{
+							"polys": 288,
+							"texid": 7
+						}
+					],
 					"name": "ynihs",
 					"polys": 400,
 					"verts": 234

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 647,
+							"texid": 0
+						}, 
+						{
+							"polys": 335,
+							"texid": 1
+						}
+					],
 					"name": "agent_smith",
 					"polys": 982,
 					"verts": 521

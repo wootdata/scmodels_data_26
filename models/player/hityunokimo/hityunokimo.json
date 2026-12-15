@@ -20,6 +20,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 198,
+							"texid": 0
+						}, 
+						{
+							"polys": 876,
+							"texid": 1
+						}, 
+						{
+							"polys": 90,
+							"texid": 2
+						}, 
+						{
+							"polys": 256,
+							"texid": 3
+						}, 
+						{
+							"polys": 58,
+							"texid": 4
+						}
+					],
 					"name": "hatyunemiku",
 					"polys": 1478,
 					"verts": 775

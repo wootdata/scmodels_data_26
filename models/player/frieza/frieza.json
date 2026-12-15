@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 276,
+							"texid": 0
+						}, 
+						{
+							"polys": 638,
+							"texid": 1
+						}, 
+						{
+							"polys": 234,
+							"texid": 2
+						}, 
+						{
+							"polys": 62,
+							"texid": 3
+						}
+					],
 					"name": "new2",
 					"polys": 1210,
 					"verts": 676

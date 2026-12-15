@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 561,
+							"texid": 0
+						}, 
+						{
+							"polys": 321,
+							"texid": 1
+						}
+					],
 					"name": "backman_ref",
 					"polys": 882,
 					"verts": 478

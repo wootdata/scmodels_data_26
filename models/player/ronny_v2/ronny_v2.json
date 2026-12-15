@@ -20,11 +20,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 677,
+							"texid": 0
+						}, 
+						{
+							"polys": 120,
+							"texid": 1
+						}
+					],
 					"name": "ronny",
 					"polys": 797,
 					"verts": 407
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 677,
+							"texid": 0
+						}, 
+						{
+							"polys": 120,
+							"texid": 1
+						}
+					],
 					"name": "ronny_2",
 					"polys": 797,
 					"verts": 407

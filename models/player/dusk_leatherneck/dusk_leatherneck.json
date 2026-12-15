@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 194,
+							"texid": 0
+						}
+					],
 					"name": "dusk_leatherneck",
 					"polys": 194,
 					"verts": 99

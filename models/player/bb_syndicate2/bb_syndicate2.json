@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 332,
+							"texid": 0
+						}, 
+						{
+							"polys": 108,
+							"texid": 1
+						}, 
+						{
+							"polys": 340,
+							"texid": 2
+						}, 
+						{
+							"polys": 166,
+							"texid": 3
+						}, 
+						{
+							"polys": 42,
+							"texid": 4
+						}
+					],
 					"name": "officer",
 					"polys": 988,
 					"verts": 506

@@ -25,6 +25,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 360,
+							"texid": 0
+						}, 
+						{
+							"polys": 166,
+							"texid": 1
+						}, 
+						{
+							"polys": 624,
+							"texid": 2
+						}, 
+						{
+							"polys": 118,
+							"texid": 3
+						}, 
+						{
+							"polys": 176,
+							"texid": 4
+						}, 
+						{
+							"polys": 57,
+							"texid": 5
+						}, 
+						{
+							"polys": 44,
+							"texid": 6
+						}, 
+						{
+							"polys": 150,
+							"texid": 7
+						}, 
+						{
+							"polys": 648,
+							"texid": 8
+						}, 
+						{
+							"polys": 181,
+							"texid": 9
+						}
+					],
 					"name": "Baum_Fuhrer",
 					"polys": 2524,
 					"verts": 1218

@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 203,
+							"texid": 0
+						}, 
+						{
+							"polys": 328,
+							"texid": 1
+						}, 
+						{
+							"polys": 188,
+							"texid": 2
+						}, 
+						{
+							"polys": 249,
+							"texid": 3
+						}, 
+						{
+							"polys": 22,
+							"texid": 4
+						}
+					],
 					"name": "state1",
 					"polys": 990,
 					"verts": 544
@@ -35,11 +57,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 72,
+							"texid": 5
+						}
+					],
 					"name": "hacktool",
 					"polys": 72,
 					"verts": 40

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 308,
+							"texid": 0
+						}
+					],
 					"name": "neutral_ref",
 					"polys": 308,
 					"verts": 157

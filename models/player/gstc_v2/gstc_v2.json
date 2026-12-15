@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 728,
+							"texid": 0
+						}
+					],
 					"name": "gs_ref",
 					"polys": 728,
 					"verts": 380

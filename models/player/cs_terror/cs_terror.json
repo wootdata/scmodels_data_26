@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 740,
+							"texid": 0
+						}
+					],
 					"name": "terror",
 					"polys": 740,
 					"verts": 372

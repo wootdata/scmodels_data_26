@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2662,
+							"texid": 0
+						}, 
+						{
+							"polys": 42,
+							"texid": 1
+						}
+					],
 					"name": "Tor_reference_max7",
 					"polys": 2704,
 					"verts": 1454

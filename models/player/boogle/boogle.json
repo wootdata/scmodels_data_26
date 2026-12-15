@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 797,
+							"texid": 0
+						}
+					],
 					"name": "boogle",
 					"polys": 797,
 					"verts": 432

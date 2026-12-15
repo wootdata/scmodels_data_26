@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1670,
+							"texid": 0
+						}, 
+						{
+							"polys": 232,
+							"texid": 1
+						}, 
+						{
+							"polys": 100,
+							"texid": 2
+						}, 
+						{
+							"polys": 772,
+							"texid": 3
+						}, 
+						{
+							"polys": 30,
+							"texid": 4
+						}, 
+						{
+							"polys": 194,
+							"texid": 5
+						}, 
+						{
+							"polys": 1282,
+							"texid": 6
+						}, 
+						{
+							"polys": 44,
+							"texid": 7
+						}
+					],
 					"name": "base2",
 					"polys": 4324,
 					"verts": 1790
@@ -35,6 +69,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2136,
+							"texid": 8
+						}
+					],
 					"name": "bOTAS",
 					"polys": 2136,
 					"verts": 1072

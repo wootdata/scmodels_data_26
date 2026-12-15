@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 117,
+							"texid": 0
+						}, 
+						{
+							"polys": 344,
+							"texid": 1
+						}
+					],
 					"name": "Mario",
 					"polys": 461,
 					"verts": 244

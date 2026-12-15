@@ -20,11 +20,47 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 384,
+							"texid": 0
+						}, 
+						{
+							"polys": 48,
+							"texid": 1
+						}, 
+						{
+							"polys": 56,
+							"texid": 2
+						}, 
+						{
+							"polys": 20,
+							"texid": 3
+						}
+					],
 					"name": "dora_high2",
 					"polys": 508,
 					"verts": 280
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 384,
+							"texid": 0
+						}, 
+						{
+							"polys": 48,
+							"texid": 1
+						}, 
+						{
+							"polys": 56,
+							"texid": 2
+						}, 
+						{
+							"polys": 20,
+							"texid": 3
+						}
+					],
 					"name": "dora_high2",
 					"polys": 508,
 					"verts": 280

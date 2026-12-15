@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1603,
+							"texid": 0
+						}, 
+						{
+							"polys": 124,
+							"texid": 1
+						}, 
+						{
+							"polys": 36,
+							"texid": 2
+						}, 
+						{
+							"polys": 69,
+							"texid": 3
+						}, 
+						{
+							"polys": 545,
+							"texid": 4
+						}
+					],
 					"name": "_un",
 					"polys": 2377,
 					"verts": 1311
@@ -35,11 +57,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 5
+						}
+					],
 					"name": "_defuse",
 					"polys": 80,
 					"verts": 44

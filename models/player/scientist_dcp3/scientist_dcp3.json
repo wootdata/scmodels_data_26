@@ -20,11 +20,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 258,
+							"texid": 0
+						}, 
+						{
+							"polys": 122,
+							"texid": 1
+						}
+					],
 					"name": "DM_Scientist_Biped1",
 					"polys": 380,
 					"verts": 203
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 436,
+							"texid": 0
+						}, 
+						{
+							"polys": 274,
+							"texid": 1
+						}
+					],
 					"name": "DM_ScienceBiped1",
 					"polys": 710,
 					"verts": 369

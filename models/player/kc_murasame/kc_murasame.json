@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 0
+						}
+					],
 					"name": "null",
 					"polys": 240,
 					"verts": 126
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 648,
+							"texid": 1
+						}, 
+						{
+							"polys": 2476,
+							"texid": 2
+						}
+					],
 					"name": "1",
 					"polys": 3124,
 					"verts": 1749
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2170,
+							"texid": 3
+						}
+					],
 					"name": "2",
 					"polys": 2170,
 					"verts": 1139
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2800,
+							"texid": 3
+						}
+					],
 					"name": "3",
 					"polys": 2800,
 					"verts": 1392
@@ -65,6 +93,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 88,
+							"texid": 4
+						}, 
+						{
+							"polys": 816,
+							"texid": 5
+						}
+					],
 					"name": "4",
 					"polys": 904,
 					"verts": 576
@@ -75,6 +113,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 220,
+							"texid": 6
+						}, 
+						{
+							"polys": 1896,
+							"texid": 2
+						}
+					],
 					"name": "5",
 					"polys": 2116,
 					"verts": 1202
@@ -85,6 +133,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2974,
+							"texid": 2
+						}
+					],
 					"name": "6",
 					"polys": 2974,
 					"verts": 1502
@@ -95,6 +149,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2247,
+							"texid": 2
+						}
+					],
 					"name": "7",
 					"polys": 2247,
 					"verts": 1167
@@ -105,6 +165,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3092,
+							"texid": 1
+						}
+					],
 					"name": "8",
 					"polys": 3092,
 					"verts": 1577
@@ -115,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2602,
+							"texid": 5
+						}
+					],
 					"name": "9",
 					"polys": 2602,
 					"verts": 1336

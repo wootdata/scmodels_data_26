@@ -25,11 +25,111 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 186,
+							"texid": 0
+						}, 
+						{
+							"polys": 304,
+							"texid": 1
+						}, 
+						{
+							"polys": 586,
+							"texid": 2
+						}, 
+						{
+							"polys": 120,
+							"texid": 3
+						}, 
+						{
+							"polys": 70,
+							"texid": 4
+						}, 
+						{
+							"polys": 70,
+							"texid": 5
+						}, 
+						{
+							"polys": 1462,
+							"texid": 6
+						}, 
+						{
+							"polys": 20,
+							"texid": 7
+						}, 
+						{
+							"polys": 104,
+							"texid": 8
+						}, 
+						{
+							"polys": 419,
+							"texid": 9
+						}, 
+						{
+							"polys": 104,
+							"texid": 10
+						}
+					],
 					"name": "ref",
 					"polys": 3445,
 					"verts": 1800
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 186,
+							"texid": 0
+						}, 
+						{
+							"polys": 304,
+							"texid": 1
+						}, 
+						{
+							"polys": 586,
+							"texid": 2
+						}, 
+						{
+							"polys": 120,
+							"texid": 3
+						}, 
+						{
+							"polys": 70,
+							"texid": 4
+						}, 
+						{
+							"polys": 70,
+							"texid": 5
+						}, 
+						{
+							"polys": 1462,
+							"texid": 6
+						}, 
+						{
+							"polys": 20,
+							"texid": 7
+						}, 
+						{
+							"polys": 104,
+							"texid": 8
+						}, 
+						{
+							"polys": 419,
+							"texid": 9
+						}, 
+						{
+							"polys": 104,
+							"texid": 10
+						}, 
+						{
+							"polys": 6,
+							"texid": 11
+						}, 
+						{
+							"polys": 16,
+							"texid": 12
+						}
+					],
 					"name": "ref2",
 					"polys": 3467,
 					"verts": 1823

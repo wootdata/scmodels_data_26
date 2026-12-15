@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1254,
+							"texid": 0
+						}
+					],
 					"name": "fam3",
 					"polys": 1254,
 					"verts": 650

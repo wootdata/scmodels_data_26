@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 84,
+							"texid": 0
+						}, 
+						{
+							"polys": 254,
+							"texid": 1
+						}, 
+						{
+							"polys": 120,
+							"texid": 2
+						}, 
+						{
+							"polys": 184,
+							"texid": 3
+						}, 
+						{
+							"polys": 226,
+							"texid": 4
+						}, 
+						{
+							"polys": 74,
+							"texid": 5
+						}
+					],
 					"name": "aeris",
 					"polys": 942,
 					"verts": 518

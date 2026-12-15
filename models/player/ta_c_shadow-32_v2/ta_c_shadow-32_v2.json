@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3639,
+							"texid": 0
+						}, 
+						{
+							"polys": 168,
+							"texid": 1
+						}, 
+						{
+							"polys": 336,
+							"texid": 2
+						}
+					],
 					"name": "1",
 					"polys": 4143,
 					"verts": 1505
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3175,
+							"texid": 0
+						}
+					],
 					"name": "2",
 					"polys": 3175,
 					"verts": 1171
@@ -45,6 +65,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 104,
+							"texid": 3
+						}
+					],
 					"name": "fullbright",
 					"polys": 104,
 					"verts": 36

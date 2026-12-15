@@ -4,6 +4,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 466,
+							"texid": 0
+						}, 
+						{
+							"polys": 1012,
+							"texid": 1
+						}, 
+						{
+							"polys": 864,
+							"texid": 2
+						}, 
+						{
+							"polys": 1,
+							"texid": 3
+						}
+					],
 					"name": "head_nepmizu",
 					"polys": 2343,
 					"verts": 1066
@@ -14,6 +32,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2868,
+							"texid": 4
+						}
+					],
 					"name": "body_nepmizu",
 					"polys": 2868,
 					"verts": 1381
@@ -24,6 +48,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2120,
+							"texid": 4
+						}
+					],
 					"name": "body1_nepmizu",
 					"polys": 2120,
 					"verts": 1072
@@ -34,6 +64,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2868,
+							"texid": 4
+						}
+					],
 					"name": "body2_nepmizu",
 					"polys": 2868,
 					"verts": 1484
@@ -44,6 +80,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3225,
+							"texid": 0
+						}
+					],
 					"name": "Hair_nepmizu",
 					"polys": 3225,
 					"verts": 1630
@@ -54,6 +96,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2160,
+							"texid": 4
+						}
+					],
 					"name": "acce_nepmizu",
 					"polys": 2160,
 					"verts": 1104

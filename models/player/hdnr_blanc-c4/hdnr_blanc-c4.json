@@ -4,6 +4,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 122,
+							"texid": 0
+						}, 
+						{
+							"polys": 122,
+							"texid": 1
+						}, 
+						{
+							"polys": 436,
+							"texid": 2
+						}, 
+						{
+							"polys": 412,
+							"texid": 3
+						}, 
+						{
+							"polys": 290,
+							"texid": 4
+						}, 
+						{
+							"polys": 580,
+							"texid": 5
+						}, 
+						{
+							"polys": 412,
+							"texid": 6
+						}, 
+						{
+							"polys": 1012,
+							"texid": 7
+						}
+					],
 					"name": "head-blanc",
 					"polys": 3386,
 					"verts": 1757
@@ -14,6 +48,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3332,
+							"texid": 8
+						}
+					],
 					"name": "body-blanc",
 					"polys": 3332,
 					"verts": 1716
@@ -24,6 +64,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2066,
+							"texid": 8
+						}
+					],
 					"name": "body1-blanc",
 					"polys": 2066,
 					"verts": 1103
@@ -34,6 +80,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1246,
+							"texid": 8
+						}
+					],
 					"name": "body2-blanc",
 					"polys": 1246,
 					"verts": 708
@@ -44,6 +96,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3191,
+							"texid": 9
+						}
+					],
 					"name": "Hair-blanc",
 					"polys": 3191,
 					"verts": 1612
@@ -54,6 +112,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 816,
+							"texid": 10
+						}
+					],
 					"name": "acce-blanc",
 					"polys": 816,
 					"verts": 369
@@ -64,6 +128,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2120,
+							"texid": 8
+						}
+					],
 					"name": "body3-blanc",
 					"polys": 2120,
 					"verts": 1090
@@ -74,6 +144,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1545,
+							"texid": 8
+						}
+					],
 					"name": "body4-blanc",
 					"polys": 1545,
 					"verts": 800
@@ -84,6 +160,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 398,
+							"texid": 8
+						}
+					],
 					"name": "body2-blanc_cull",
 					"polys": 398,
 					"verts": 237

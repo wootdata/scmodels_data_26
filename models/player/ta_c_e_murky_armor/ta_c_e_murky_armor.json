@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 36,
+							"texid": 0
+						}, 
+						{
+							"polys": 3156,
+							"texid": 1
+						}, 
+						{
+							"polys": 36,
+							"texid": 2
+						}, 
+						{
+							"polys": 336,
+							"texid": 3
+						}
+					],
 					"name": "1",
 					"polys": 3564,
 					"verts": 1501
@@ -35,6 +53,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2466,
+							"texid": 1
+						}
+					],
 					"name": "2",
 					"polys": 2466,
 					"verts": 1350
@@ -45,6 +69,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 264,
+							"texid": 4
+						}
+					],
 					"name": "Eye",
 					"polys": 264,
 					"verts": 134
@@ -55,6 +85,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1552,
+							"texid": 5
+						}, 
+						{
+							"polys": 594,
+							"texid": 6
+						}
+					],
 					"name": "Armor",
 					"polys": 2146,
 					"verts": 1272

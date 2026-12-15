@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1012,
+							"texid": 0
+						}
+					],
 					"name": "head_nep",
 					"polys": 1012,
 					"verts": 526
@@ -14,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3272,
+							"texid": 1
+						}
+					],
 					"name": "body_nep",
 					"polys": 3272,
 					"verts": 1682
@@ -24,6 +36,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1912,
+							"texid": 1
+						}, 
+						{
+							"polys": 1,
+							"texid": 2
+						}
+					],
 					"name": "body1_nep",
 					"polys": 1913,
 					"verts": 971
@@ -34,6 +56,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2730,
+							"texid": 1
+						}
+					],
 					"name": "body2_nep",
 					"polys": 2730,
 					"verts": 1380
@@ -44,6 +72,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3225,
+							"texid": 3
+						}
+					],
 					"name": "hair_nep",
 					"polys": 3225,
 					"verts": 1630
@@ -54,6 +88,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 466,
+							"texid": 3
+						}
+					],
 					"name": "Hair1_nep",
 					"polys": 466,
 					"verts": 240
@@ -64,6 +104,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1324,
+							"texid": 1
+						}, 
+						{
+							"polys": 280,
+							"texid": 4
+						}
+					],
 					"name": "acce_nep",
 					"polys": 1604,
 					"verts": 845

@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 48,
+							"texid": 0
+						}, 
+						{
+							"polys": 20,
+							"texid": 1
+						}, 
+						{
+							"polys": 2734,
+							"texid": 2
+						}, 
+						{
+							"polys": 40,
+							"texid": 3
+						}, 
+						{
+							"polys": 12,
+							"texid": 4
+						}
+					],
 					"name": "marine_scrot",
 					"polys": 2854,
 					"verts": 1550

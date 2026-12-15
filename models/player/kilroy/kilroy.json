@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 616,
+							"texid": 0
+						}, 
+						{
+							"polys": 992,
+							"texid": 1
+						}, 
+						{
+							"polys": 639,
+							"texid": 2
+						}, 
+						{
+							"polys": 142,
+							"texid": 3
+						}, 
+						{
+							"polys": 63,
+							"texid": 4
+						}, 
+						{
+							"polys": 85,
+							"texid": 5
+						}, 
+						{
+							"polys": 22,
+							"texid": 6
+						}, 
+						{
+							"polys": 320,
+							"texid": 7
+						}
+					],
 					"name": "gordon_LOD0",
 					"polys": 2879,
 					"verts": 1473

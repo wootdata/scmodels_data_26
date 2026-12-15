@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1009,
+							"texid": 0
+						}
+					],
 					"name": "actiongordon",
 					"polys": 1009,
 					"verts": 519

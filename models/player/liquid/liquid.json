@@ -20,11 +20,39 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 766,
+							"texid": 0
+						}, 
+						{
+							"polys": 34,
+							"texid": 1
+						}, 
+						{
+							"polys": 7,
+							"texid": 2
+						}
+					],
 					"name": "black",
 					"polys": 807,
 					"verts": 416
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 766,
+							"texid": 0
+						}, 
+						{
+							"polys": 34,
+							"texid": 1
+						}, 
+						{
+							"polys": 7,
+							"texid": 2
+						}
+					],
 					"name": "black_2",
 					"polys": 807,
 					"verts": 416

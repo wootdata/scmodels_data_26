@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2918,
+							"texid": 0
+						}, 
+						{
+							"polys": 404,
+							"texid": 1
+						}, 
+						{
+							"polys": 316,
+							"texid": 2
+						}, 
+						{
+							"polys": 216,
+							"texid": 3
+						}
+					],
 					"name": "bunnylookinass",
 					"polys": 3854,
 					"verts": 2014
@@ -35,6 +53,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3266,
+							"texid": 1
+						}
+					],
 					"name": "whatchulookinat",
 					"polys": 3266,
 					"verts": 1648
@@ -45,6 +69,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1522,
+							"texid": 0
+						}, 
+						{
+							"polys": 1758,
+							"texid": 1
+						}
+					],
 					"name": "what",
 					"polys": 3280,
 					"verts": 1687

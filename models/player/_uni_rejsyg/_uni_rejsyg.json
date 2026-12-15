@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1147,
+							"texid": 0
+						}, 
+						{
+							"polys": 800,
+							"texid": 1
+						}
+					],
 					"name": "&Uni_Rejsyg_uniHairTop-C2",
 					"polys": 1947,
 					"verts": 929
@@ -30,6 +40,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1761,
+							"texid": 0
+						}
+					],
 					"name": "&Uni_Rejsyg_uniHairMid-C2",
 					"polys": 1761,
 					"verts": 1002
@@ -40,6 +56,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1222,
+							"texid": 0
+						}
+					],
 					"name": "&Uni_Rejsyg_uniHairLow-C2",
 					"polys": 1222,
 					"verts": 709
@@ -50,6 +72,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1620,
+							"texid": 0
+						}
+					],
 					"name": "&Uni_Rejsyg_uniHairBase-C2",
 					"polys": 1620,
 					"verts": 889
@@ -60,6 +88,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 938,
+							"texid": 2
+						}
+					],
 					"name": "&Uni_Rejsyg_uniFace-C3",
 					"polys": 938,
 					"verts": 492
@@ -70,6 +104,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1410,
+							"texid": 3
+						}
+					],
 					"name": "&Uni_Rejsyg_uniLeftArm-C2",
 					"polys": 1410,
 					"verts": 710
@@ -80,6 +120,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1410,
+							"texid": 3
+						}
+					],
 					"name": "&Uni_Rejsyg_uniRightArm-C2",
 					"polys": 1410,
 					"verts": 711
@@ -90,6 +136,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 705,
+							"texid": 3
+						}
+					],
 					"name": "&Uni_Rejsyg_uniSpine-C2",
 					"polys": 705,
 					"verts": 411
@@ -100,6 +152,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1901,
+							"texid": 3
+						}
+					],
 					"name": "&Uni_Rejsyg_uniChestSpineless-C2",
 					"polys": 1901,
 					"verts": 1046
@@ -110,6 +168,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1818,
+							"texid": 3
+						}
+					],
 					"name": "&Uni_Rejsyg_uniWaist-C2",
 					"polys": 1818,
 					"verts": 822
@@ -120,6 +184,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1584,
+							"texid": 3
+						}
+					],
 					"name": "&Uni_Rejsyg_uniSkirt-D4",
 					"polys": 1584,
 					"verts": 512
@@ -130,6 +200,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1702,
+							"texid": 3
+						}
+					],
 					"name": "&Uni_Rejsyg_uniLegs-E5",
 					"polys": 1702,
 					"verts": 865

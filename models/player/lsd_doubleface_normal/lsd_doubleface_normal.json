@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 137,
+							"texid": 0
+						}
+					],
 					"name": "doubleface",
 					"polys": 137,
 					"verts": 81
